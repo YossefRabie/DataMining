@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# duplicate download archive of data/raw/canvas/ (extracted copy is committed)
+data/raw/canvas/dataverse_files_canvas.zip

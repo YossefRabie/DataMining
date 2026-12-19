@@ -1,0 +1,14 @@
+{
+  // Interpreter with pandas / scikit-learn / mlxtend / streamlit / matplotlib installed
+  "python.defaultInterpreterPath": "${env:USERPROFILE}\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "terminal.integrated.env.windows": {
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "notebook.defaultFormatter": "ms-python.python",
+  "files.encoding": "utf8",
+  "[python]": {
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true
+  }
+}

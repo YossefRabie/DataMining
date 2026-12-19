@@ -1,0 +1,27 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Prepare data (cleaning)",
+            "type": "shell",
+            "command": "python prepare_canvas.py",
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": []
+        },
+        {
+            "label": "Evaluate (5-fold CV)",
+            "type": "shell",
+            "command": "python evaluate_canvas.py",
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run Streamlit app",
+            "type": "shell",
+            "command": "streamlit run app.py --server.port 8501",
+            "options": { "cwd": "${workspaceFolder}" },
+            "isBackground": true,
+            "problemMatcher": []
+        }
+    ]
+}

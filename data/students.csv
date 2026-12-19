@@ -1,0 +1,2314 @@
+student_id,interests,study_hours,attendance
+S0001,Humanities;Professions and Applied Sciences,3.0,0.185
+S0002,Business and Management;Professions and Applied Sciences,0.5,0.236
+S0003,Humanities;Interdisciplinary and Other,,0.081
+S0004,Business and Management;Social Sciences,3.0,0.253
+S0005,Humanities;Professions and Applied Sciences,5.0,0.143
+S0006,Professions and Applied Sciences;Social Sciences,7.0,0.134
+S0007,Business and Management;Social Sciences,1.5,0.138
+S0008,Business and Management;Professions and Applied Sciences,5.0,0.041
+S0009,Education;Professions and Applied Sciences,3.0,0.061
+S0010,Humanities;Professions and Applied Sciences,1.5,0.03
+S0011,Education;Humanities,,0.256
+S0012,Education;Social Sciences,,0.177
+S0013,Humanities;Professions and Applied Sciences,10.0,0.076
+S0014,Humanities;Interdisciplinary and Other,5.0,0.033
+S0015,Humanities;Interdisciplinary and Other,,0.218
+S0016,Computer Science;Professions and Applied Sciences,3.0,0.096
+S0017,Humanities;Interdisciplinary and Other,,0.031
+S0018,Business and Management;Education,,0.021
+S0019,Medical Pre-Medical;Social Sciences,3.0,0.083
+S0020,Humanities;Interdisciplinary and Other,5.0,0.042
+S0021,Professions and Applied Sciences;Social Sciences,,0.044
+S0022,Professions and Applied Sciences;Social Sciences,2.2,0.077
+S0023,Professions and Applied Sciences,8.5,0.204
+S0024,Business and Management;Professions and Applied Sciences,,0.034
+S0025,Business and Management;Professions and Applied Sciences,1.5,0.035
+S0026,Humanities;Interdisciplinary and Other,1.5,0.174
+S0027,Business and Management,7.0,0.123
+S0028,Education;Professions and Applied Sciences,5.0,0.137
+S0029,Business and Management;Professions and Applied Sciences,1.0,0.021
+S0030,Education;Mathematics & Statistics,,0.046
+S0031,Business and Management;Social Sciences,3.0,0.11
+S0032,Humanities;Professions and Applied Sciences,7.0,0.112
+S0033,Humanities;Professions and Applied Sciences,1.5,0.082
+S0034,Humanities;Interdisciplinary and Other,3.0,0.149
+S0035,Humanities;Professions and Applied Sciences,5.0,0.024
+S0036,Humanities;Social Sciences,10.0,0.255
+S0037,Humanities;Medical Pre-Medical,5.0,0.1
+S0038,Education;Social Sciences,7.0,0.147
+S0039,Professions and Applied Sciences;Social Sciences,,0.046
+S0040,Education;Professions and Applied Sciences,7.0,0.289
+S0041,Business and Management;Professions and Applied Sciences,,0.039
+S0042,Business and Management;Professions and Applied Sciences,,0.021
+S0043,Education;Interdisciplinary and Other,,0.168
+S0044,Professions and Applied Sciences;Social Sciences,1.5,0.087
+S0045,Humanities;Professions and Applied Sciences,,0.013
+S0046,Humanities;Mathematics & Statistics,2.2,0.018
+S0047,Humanities;Professions and Applied Sciences,,0.056
+S0048,Business and Management;Computer Science,1.5,0.503
+S0049,Education,,0.188
+S0050,Computer Science;Education,3.0,0.121
+S0051,Business and Management;Professions and Applied Sciences,,0.028
+S0052,Education;Professions and Applied Sciences,3.0,0.045
+S0053,Humanities;Professions and Applied Sciences,,0.076
+S0054,Humanities;Professions and Applied Sciences,10.0,0.067
+S0055,Mathematics & Statistics;Social Sciences,5.0,0.105
+S0056,Computer Science;Education,1.5,0.098
+S0057,Education;Interdisciplinary and Other,,0.054
+S0058,Humanities,1.5,0.047
+S0059,Interdisciplinary and Other;Professions and Applied Sciences,2.2,0.101
+S0060,Computer Science;Education,,0.162
+S0061,Education;Interdisciplinary and Other,,0.089
+S0062,Education;Interdisciplinary and Other,,0.051
+S0063,Professions and Applied Sciences;Social Sciences,3.0,0.141
+S0064,Humanities;Professions and Applied Sciences,8.5,0.458
+S0065,Computer Science;Professions and Applied Sciences,,0.155
+S0066,Business and Management;Professions and Applied Sciences,7.0,0.159
+S0067,Business and Management;Humanities,0.5,0.264
+S0068,Education;Humanities,3.0,0.103
+S0069,Business and Management;Humanities,,0.047
+S0070,Computer Science;Professions and Applied Sciences,3.0,0.1
+S0071,Business and Management;Professions and Applied Sciences,1.5,0.02
+S0072,Interdisciplinary and Other;Professions and Applied Sciences,,0.404
+S0073,Business and Management,,0.113
+S0074,Computer Science;Interdisciplinary and Other,,0.259
+S0075,Business and Management;Professions and Applied Sciences,,0.045
+S0076,Business and Management;Interdisciplinary and Other,,0.079
+S0077,Business and Management;Interdisciplinary and Other,,0.073
+S0078,Business and Management;Professions and Applied Sciences,,0.042
+S0079,Computer Science;Interdisciplinary and Other,,0.084
+S0080,Computer Science;Medical Pre-Medical,,0.136
+S0081,Business and Management;Computer Science,,0.286
+S0082,Education;Interdisciplinary and Other,,0.038
+S0083,Computer Science;Mathematics & Statistics,3.0,0.122
+S0084,Humanities;Medical Pre-Medical,,0.294
+S0085,Humanities;Interdisciplinary and Other,,0.265
+S0086,Computer Science;Interdisciplinary and Other,,0.133
+S0087,Humanities;Interdisciplinary and Other,,0.052
+S0088,Interdisciplinary and Other;Medical Pre-Medical,,0.014
+S0089,Interdisciplinary and Other;Social Sciences,,0.099
+S0090,Business and Management;Interdisciplinary and Other,,0.19
+S0091,Interdisciplinary and Other;Medical Pre-Medical,,0.046
+S0092,Humanities;Professions and Applied Sciences,,0.102
+S0093,Business and Management;Medical Pre-Medical,,0.05
+S0094,Computer Science;Professions and Applied Sciences,,0.11
+S0095,Interdisciplinary and Other;Medical Pre-Medical,,0.03
+S0096,Interdisciplinary and Other;Medical Pre-Medical,,0.084
+S0097,Interdisciplinary and Other;Professions and Applied Sciences,,0.049
+S0098,Computer Science;Humanities,,0.191
+S0099,Humanities;Medical Pre-Medical,,0.108
+S0100,Humanities;Professions and Applied Sciences,,0.268
+S0101,Education;Humanities,,0.027
+S0102,Interdisciplinary and Other;Medical Pre-Medical,,0.028
+S0103,Interdisciplinary and Other;Medical Pre-Medical,,0.159
+S0104,Humanities;Interdisciplinary and Other,,0.286
+S0105,Business and Management;Education,,0.166
+S0106,Business and Management;Interdisciplinary and Other,,0.073
+S0107,Business and Management;Education,,0.072
+S0108,Interdisciplinary and Other;Social Sciences,,0.048
+S0109,Education;Interdisciplinary and Other,,0.039
+S0110,Business and Management;Computer Science,,0.055
+S0111,Business and Management;Professions and Applied Sciences,,0.018
+S0112,Business and Management;Humanities,,0.286
+S0113,Computer Science;Interdisciplinary and Other,,0.056
+S0114,Humanities;Professions and Applied Sciences,,0.088
+S0115,Education;Interdisciplinary and Other,,0.062
+S0116,Business and Management;Professions and Applied Sciences,,0.108
+S0117,Humanities;Professions and Applied Sciences,,0.13
+S0118,Humanities;Professions and Applied Sciences,,0.079
+S0119,Business and Management;Education,1.5,0.016
+S0120,Business and Management;Professions and Applied Sciences,,0.035
+S0121,Business and Management;Interdisciplinary and Other,,0.102
+S0122,Business and Management;Professions and Applied Sciences,,0.179
+S0123,Humanities;Medical Pre-Medical,,0.118
+S0124,Business and Management;Computer Science,,0.173
+S0125,Interdisciplinary and Other;Medical Pre-Medical,,0.203
+S0126,Computer Science;Interdisciplinary and Other,,0.051
+S0127,Humanities;Interdisciplinary and Other,,0.211
+S0128,Interdisciplinary and Other;Professions and Applied Sciences,,0.028
+S0129,Physical Sciences;Professions and Applied Sciences,,0.13
+S0130,Education;Mathematics & Statistics,,0.057
+S0131,Interdisciplinary and Other;Medical Pre-Medical,,0.025
+S0132,Business and Management;Interdisciplinary and Other,,0.1
+S0133,Business and Management;Professions and Applied Sciences,,0.152
+S0134,Medical Pre-Medical;Professions and Applied Sciences,,0.003
+S0135,Interdisciplinary and Other;Professions and Applied Sciences,,0.138
+S0136,Interdisciplinary and Other;Professions and Applied Sciences,,0.065
+S0137,Computer Science;Education,,0.208
+S0138,Computer Science;Interdisciplinary and Other,,0.051
+S0139,Business and Management;Computer Science,,0.038
+S0140,Interdisciplinary and Other;Medical Pre-Medical,,0.072
+S0141,Interdisciplinary and Other;Medical Pre-Medical,,0.019
+S0142,Business and Management;Interdisciplinary and Other,,0.086
+S0143,Business and Management;Humanities,,
+S0144,Humanities;Interdisciplinary and Other,,0.1
+S0145,Interdisciplinary and Other;Medical Pre-Medical,,0.046
+S0146,Business and Management;Humanities,,0.023
+S0147,Computer Science;Professions and Applied Sciences,,0.061
+S0148,Business and Management;Education,,0.048
+S0149,Medical Pre-Medical;Professions and Applied Sciences,,0.082
+S0150,Business and Management;Education,,0.027
+S0151,Interdisciplinary and Other;Professions and Applied Sciences,,0.22
+S0152,Computer Science;Professions and Applied Sciences,,0.02
+S0153,Education;Professions and Applied Sciences,,0.024
+S0154,Business and Management;Interdisciplinary and Other,,0.02
+S0155,Interdisciplinary and Other;Professions and Applied Sciences,,0.16
+S0156,Business and Management;Professions and Applied Sciences,,0.039
+S0157,Education;Interdisciplinary and Other,,0.233
+S0158,Computer Science;Interdisciplinary and Other,,0.04
+S0159,Interdisciplinary and Other;Medical Pre-Medical,,0.021
+S0160,Education;Interdisciplinary and Other,,0.1
+S0161,Computer Science;Interdisciplinary and Other,,0.068
+S0162,Business and Management;Interdisciplinary and Other,,0.075
+S0163,Humanities;Interdisciplinary and Other,,0.302
+S0164,Education;Professions and Applied Sciences,,0.073
+S0165,Business and Management;Computer Science,,0.04
+S0166,Business and Management;Professions and Applied Sciences,,0.164
+S0167,Business and Management;Professions and Applied Sciences,,0.018
+S0168,Computer Science;Interdisciplinary and Other,,0.038
+S0169,Business and Management;Professions and Applied Sciences,,0.02
+S0170,Business and Management;Professions and Applied Sciences,,0.034
+S0171,Computer Science;Interdisciplinary and Other,,0.053
+S0172,Computer Science;Interdisciplinary and Other,,0.037
+S0173,Business and Management;Computer Science,,0.043
+S0174,Business and Management;Professions and Applied Sciences,,0.048
+S0175,Education;Interdisciplinary and Other,,0.024
+S0176,Education;Interdisciplinary and Other,,0.053
+S0177,Business and Management;Professions and Applied Sciences,,0.02
+S0178,Education;Professions and Applied Sciences,,0.429
+S0179,Physical Sciences;Professions and Applied Sciences,,0.197
+S0180,Computer Science;Interdisciplinary and Other,,0.195
+S0181,Interdisciplinary and Other;Medical Pre-Medical,,
+S0182,Medical Pre-Medical;Professions and Applied Sciences,,0.146
+S0183,Computer Science;Interdisciplinary and Other,,0.051
+S0184,Interdisciplinary and Other;Physical Sciences,,0.222
+S0185,Computer Science;Humanities,,0.026
+S0186,Interdisciplinary and Other;Medical Pre-Medical,,0.095
+S0187,Interdisciplinary and Other;Professions and Applied Sciences,,0.071
+S0188,Education;Mathematics & Statistics,,0.073
+S0189,Interdisciplinary and Other;Professions and Applied Sciences,,0.048
+S0190,Computer Science;Medical Pre-Medical,,0.129
+S0191,Interdisciplinary and Other;Medical Pre-Medical,,0.318
+S0192,Interdisciplinary and Other,,0.121
+S0193,Business and Management;Mathematics & Statistics,,0.061
+S0194,Business and Management;Professions and Applied Sciences,,0.109
+S0195,Education;Humanities,,0.074
+S0196,Humanities;Interdisciplinary and Other,,0.04
+S0197,Humanities;Interdisciplinary and Other,,0.107
+S0198,Computer Science;Humanities,,0.115
+S0199,Education;Humanities,,0.115
+S0200,Humanities;Professions and Applied Sciences,1.5,0.154
+S0201,Education;Humanities,,0.111
+S0202,Business and Management;Medical Pre-Medical,,0.02
+S0203,Education;Professions and Applied Sciences,7.0,0.168
+S0204,Medical Pre-Medical;Professions and Applied Sciences,,0.06
+S0205,Computer Science;Humanities,,0.043
+S0206,Humanities;Interdisciplinary and Other,,0.042
+S0207,Interdisciplinary and Other;Professions and Applied Sciences,,0.068
+S0208,Business and Management;Humanities,,0.048
+S0209,Business and Management;Professions and Applied Sciences,,0.066
+S0210,Medical Pre-Medical;Professions and Applied Sciences,,0.017
+S0211,Computer Science;Professions and Applied Sciences,1.5,0.251
+S0212,Humanities;Interdisciplinary and Other,,0.081
+S0213,Business and Management;Professions and Applied Sciences,,0.028
+S0214,Education;Professions and Applied Sciences,,0.168
+S0215,Interdisciplinary and Other;Physical Sciences,,0.063
+S0216,Interdisciplinary and Other;Medical Pre-Medical,,0.443
+S0217,Humanities;Medical Pre-Medical,,0.112
+S0218,Interdisciplinary and Other;Physical Sciences,,0.294
+S0219,Business and Management;Computer Science,,0.046
+S0220,Humanities;Professions and Applied Sciences,3.0,0.047
+S0221,Business and Management;Education,,0.043
+S0222,Computer Science;Medical Pre-Medical,,0.252
+S0223,Humanities;Professions and Applied Sciences,3.0,0.03
+S0224,Medical Pre-Medical;Social Sciences,,0.029
+S0225,Business and Management;Education,,0.034
+S0226,Humanities;Interdisciplinary and Other,,0.389
+S0227,Humanities;Medical Pre-Medical,,0.166
+S0228,Business and Management;Computer Science,,0.037
+S0229,Education;Interdisciplinary and Other,,0.102
+S0230,Humanities;Professions and Applied Sciences,,0.051
+S0231,Business and Management;Interdisciplinary and Other,7.0,0.059
+S0232,Business and Management;Computer Science,,0.058
+S0233,Education,,0.059
+S0234,Interdisciplinary and Other;Social Sciences,,0.178
+S0235,Humanities;Professions and Applied Sciences,,0.09
+S0236,Computer Science;Professions and Applied Sciences,,0.162
+S0237,Humanities;Medical Pre-Medical,,0.046
+S0238,Business and Management;Humanities,,0.028
+S0239,Education;Interdisciplinary and Other,,0.029
+S0240,Computer Science;Mathematics & Statistics,,0.497
+S0241,Computer Science;Education,,0.182
+S0242,Business and Management;Professions and Applied Sciences,,0.224
+S0243,Humanities;Professions and Applied Sciences,7.5,0.217
+S0244,Education;Interdisciplinary and Other,,0.031
+S0245,Business and Management;Professions and Applied Sciences,,0.083
+S0246,Education;Professions and Applied Sciences,,0.023
+S0247,Education;Medical Pre-Medical,,0.14
+S0248,Professions and Applied Sciences;Social Sciences,,0.03
+S0249,Professions and Applied Sciences,5.0,0.125
+S0250,Business and Management;Interdisciplinary and Other,1.5,0.046
+S0251,Computer Science;Education,,0.105
+S0252,Education;Professions and Applied Sciences,3.0,0.261
+S0253,Computer Science;Mathematics & Statistics,,0.175
+S0254,Education;Professions and Applied Sciences,1.5,0.314
+S0255,Education;Professions and Applied Sciences,,0.02
+S0256,Business and Management;Professions and Applied Sciences,,0.011
+S0257,Medical Pre-Medical;Social Sciences,,0.049
+S0258,Business and Management;Interdisciplinary and Other,,
+S0259,Humanities;Professions and Applied Sciences,1.5,0.086
+S0260,Business and Management;Education,3.0,0.313
+S0261,Education;Professions and Applied Sciences,,0.025
+S0262,Humanities;Professions and Applied Sciences,5.0,0.317
+S0263,Education;Interdisciplinary and Other,0.5,0.02
+S0264,Business and Management;Professions and Applied Sciences,3.0,0.063
+S0265,Business and Management;Social Sciences,1.5,0.029
+S0266,Interdisciplinary and Other;Medical Pre-Medical,3.0,0.013
+S0267,Computer Science;Professions and Applied Sciences,3.0,0.103
+S0268,Education;Interdisciplinary and Other,,0.207
+S0269,Business and Management;Humanities,,0.021
+S0270,Business and Management;Computer Science,1.5,0.069
+S0271,Business and Management;Interdisciplinary and Other,,0.35
+S0272,Business and Management;Education,3.0,0.172
+S0273,Medical Pre-Medical;Professions and Applied Sciences,1.5,0.316
+S0274,Professions and Applied Sciences;Social Sciences,3.0,0.298
+S0275,Interdisciplinary and Other;Professions and Applied Sciences,,0.112
+S0276,Education;Professions and Applied Sciences,5.0,0.209
+S0277,Education;Interdisciplinary and Other,,0.139
+S0278,Humanities;Professions and Applied Sciences,1.5,0.048
+S0279,Business and Management;Physical Sciences,,0.131
+S0280,Professions and Applied Sciences,,0.006
+S0281,Business and Management;Education,,0.03
+S0282,Education;Interdisciplinary and Other,,0.027
+S0283,Humanities;Interdisciplinary and Other,,0.05
+S0284,Education;Professions and Applied Sciences,,0.019
+S0285,Business and Management;Computer Science,,0.068
+S0286,Business and Management;Professions and Applied Sciences,,0.097
+S0287,Professions and Applied Sciences;Social Sciences,,0.074
+S0288,Medical Pre-Medical;Professions and Applied Sciences,,0.061
+S0289,Professions and Applied Sciences;Social Sciences,,
+S0290,Business and Management;Professions and Applied Sciences,,0.123
+S0291,Professions and Applied Sciences;Social Sciences,,0.017
+S0292,Professions and Applied Sciences,,
+S0293,Business and Management;Computer Science,,
+S0294,Business and Management;Medical Pre-Medical,,0.024
+S0295,Business and Management;Interdisciplinary and Other,,0.068
+S0296,Computer Science;Professions and Applied Sciences,,
+S0297,Education;Professions and Applied Sciences,,0.009
+S0298,Business and Management;Social Sciences,,0.017
+S0299,Business and Management;Social Sciences,,0.011
+S0300,Medical Pre-Medical;Professions and Applied Sciences,,0.01
+S0301,Business and Management;Professions and Applied Sciences,,0.015
+S0302,Business and Management;Interdisciplinary and Other,,0.026
+S0303,Business and Management;Social Sciences,,0.016
+S0304,Business and Management;Professions and Applied Sciences,,
+S0305,Business and Management;Professions and Applied Sciences,,0.061
+S0306,Business and Management;Professions and Applied Sciences,,0.036
+S0307,Humanities;Professions and Applied Sciences,,0.02
+S0308,Business and Management;Professions and Applied Sciences,,0.021
+S0309,Business and Management;Humanities,,0.014
+S0310,Business and Management;Computer Science,,0.052
+S0311,Interdisciplinary and Other;Professions and Applied Sciences,,0.019
+S0312,Education;Interdisciplinary and Other,,0.019
+S0313,Professions and Applied Sciences;Social Sciences,,0.021
+S0314,Business and Management;Interdisciplinary and Other,,0.038
+S0315,Business and Management;Medical Pre-Medical,,0.012
+S0316,Business and Management;Professions and Applied Sciences,,0.181
+S0317,Business and Management;Professions and Applied Sciences,,0.02
+S0318,Professions and Applied Sciences;Social Sciences,,0.243
+S0319,Business and Management;Professions and Applied Sciences,,0.029
+S0320,Interdisciplinary and Other;Professions and Applied Sciences,,0.024
+S0321,Computer Science;Professions and Applied Sciences,,0.019
+S0322,Business and Management;Professions and Applied Sciences,,0.009
+S0323,Interdisciplinary and Other;Professions and Applied Sciences,,0.039
+S0324,Interdisciplinary and Other;Professions and Applied Sciences,,0.012
+S0325,Computer Science;Interdisciplinary and Other,,0.02
+S0326,Business and Management;Professions and Applied Sciences,,
+S0327,Business and Management,,0.042
+S0328,Computer Science;Professions and Applied Sciences,,
+S0329,Business and Management;Professions and Applied Sciences,,0.022
+S0330,Business and Management;Professions and Applied Sciences,,0.086
+S0331,Business and Management;Computer Science,,
+S0332,Business and Management;Computer Science,,0.05
+S0333,Business and Management;Education,,0.019
+S0334,Business and Management;Professions and Applied Sciences,,0.07
+S0335,Business and Management,,0.016
+S0336,Business and Management;Professions and Applied Sciences,,0.12
+S0337,Computer Science;Interdisciplinary and Other,,0.043
+S0338,Medical Pre-Medical;Professions and Applied Sciences,,0.03
+S0339,Business and Management;Humanities,,0.064
+S0340,Business and Management;Education,,0.017
+S0341,Business and Management;Education,,0.034
+S0342,Computer Science;Interdisciplinary and Other,,0.083
+S0343,Education;Interdisciplinary and Other,,0.092
+S0344,Business and Management;Professions and Applied Sciences,,0.012
+S0345,Business and Management;Professions and Applied Sciences,,0.036
+S0346,Business and Management;Education,,
+S0347,Business and Management;Professions and Applied Sciences,,0.023
+S0348,Education;Interdisciplinary and Other,,0.056
+S0349,Interdisciplinary and Other;Professions and Applied Sciences,,0.111
+S0350,Business and Management;Professions and Applied Sciences,,0.011
+S0351,Business and Management;Computer Science,,0.043
+S0352,Business and Management;Professions and Applied Sciences,,0.011
+S0353,Interdisciplinary and Other;Professions and Applied Sciences,,0.088
+S0354,Business and Management;Professions and Applied Sciences,,0.086
+S0355,Business and Management;Education,,
+S0356,Interdisciplinary and Other;Professions and Applied Sciences,,0.026
+S0357,Business and Management;Education,,0.026
+S0358,Computer Science;Professions and Applied Sciences,,0.06
+S0359,Mathematics & Statistics;Professions and Applied Sciences,,0.069
+S0360,Business and Management;Professions and Applied Sciences,,0.229
+S0361,Business and Management;Professions and Applied Sciences,,0.119
+S0362,Business and Management;Professions and Applied Sciences,,0.097
+S0363,Business and Management;Professions and Applied Sciences,,0.147
+S0364,Business and Management;Professions and Applied Sciences,,0.027
+S0365,Education;Interdisciplinary and Other,,0.018
+S0366,Computer Science;Professions and Applied Sciences,,0.045
+S0367,Business and Management;Humanities,,0.021
+S0368,Interdisciplinary and Other;Mathematics & Statistics,,0.034
+S0369,Education;Humanities,,0.072
+S0370,Professions and Applied Sciences,,0.024
+S0371,Computer Science;Interdisciplinary and Other,,0.099
+S0372,Education;Professions and Applied Sciences,5.0,0.052
+S0373,Medical Pre-Medical;Professions and Applied Sciences,,0.109
+S0374,Humanities;Interdisciplinary and Other,,0.205
+S0375,Humanities;Professions and Applied Sciences,3.0,0.076
+S0376,Education;Humanities,,0.202
+S0377,Humanities;Interdisciplinary and Other,,0.179
+S0378,Humanities;Interdisciplinary and Other,,0.298
+S0379,Professions and Applied Sciences,1.5,0.042
+S0380,Humanities;Interdisciplinary and Other,,0.175
+S0381,Education;Medical Pre-Medical,,0.129
+S0382,Education,,0.032
+S0383,Computer Science;Professions and Applied Sciences,,0.056
+S0384,Humanities;Professions and Applied Sciences,,0.361
+S0385,Business and Management;Humanities,,0.032
+S0386,Business and Management;Humanities,,0.077
+S0387,Business and Management;Humanities,,0.126
+S0388,Computer Science;Humanities,,0.115
+S0389,Business and Management;Humanities,,0.003
+S0390,Computer Science;Education,,0.134
+S0391,Education;Medical Pre-Medical,7.0,0.145
+S0392,Interdisciplinary and Other;Medical Pre-Medical,,0.138
+S0393,Interdisciplinary and Other;Medical Pre-Medical,,0.13
+S0394,Business and Management;Education,,0.056
+S0395,Business and Management;Interdisciplinary and Other,,0.022
+S0396,Computer Science;Professions and Applied Sciences,,0.184
+S0397,Business and Management;Computer Science,,0.178
+S0398,Humanities;Medical Pre-Medical,,0.174
+S0399,Humanities;Medical Pre-Medical,,0.403
+S0400,Medical Pre-Medical;Professions and Applied Sciences,,0.043
+S0401,Business and Management;Professions and Applied Sciences,,0.017
+S0402,Business and Management;Professions and Applied Sciences,1.5,0.047
+S0403,Business and Management;Medical Pre-Medical,,0.249
+S0404,Business and Management;Professions and Applied Sciences,,0.036
+S0405,Humanities;Professions and Applied Sciences,0.5,0.038
+S0406,Humanities;Professions and Applied Sciences,,0.063
+S0407,Business and Management;Education,,0.131
+S0408,Computer Science;Education,,0.123
+S0409,Business and Management;Interdisciplinary and Other,,0.122
+S0410,Computer Science;Education,,0.129
+S0411,Humanities;Interdisciplinary and Other,,0.066
+S0412,Business and Management;Professions and Applied Sciences,,0.045
+S0413,Computer Science;Medical Pre-Medical,,0.188
+S0414,Computer Science;Mathematics & Statistics,,0.174
+S0415,Computer Science;Education,,0.041
+S0416,Medical Pre-Medical;Professions and Applied Sciences,,0.012
+S0417,Medical Pre-Medical;Professions and Applied Sciences,,0.1
+S0418,Humanities;Medical Pre-Medical,,0.014
+S0419,Business and Management;Humanities,,0.082
+S0420,Business and Management;Professions and Applied Sciences,,0.124
+S0421,Education;Humanities,,0.048
+S0422,Business and Management;Professions and Applied Sciences,,0.031
+S0423,Education;Professions and Applied Sciences,3.0,0.199
+S0424,Humanities;Interdisciplinary and Other,,0.149
+S0425,Humanities;Interdisciplinary and Other,,0.02
+S0426,Humanities;Interdisciplinary and Other,,0.032
+S0427,Humanities;Interdisciplinary and Other,3.0,0.26
+S0428,Business and Management;Professions and Applied Sciences,,0.044
+S0429,Professions and Applied Sciences;Social Sciences,,0.056
+S0430,Humanities;Social Sciences,1.5,0.056
+S0431,Humanities;Social Sciences,5.0,0.235
+S0432,Humanities;Professions and Applied Sciences,5.0,0.044
+S0433,Business and Management;Social Sciences,,0.061
+S0434,Computer Science;Interdisciplinary and Other,,0.067
+S0435,Interdisciplinary and Other;Professions and Applied Sciences,,0.035
+S0436,Interdisciplinary and Other;Social Sciences,,0.036
+S0437,Business and Management;Professions and Applied Sciences,1.5,0.193
+S0438,Education;Physical Sciences,,0.026
+S0439,Business and Management,3.0,0.021
+S0440,Education;Interdisciplinary and Other,,0.031
+S0441,Business and Management;Professions and Applied Sciences,0.5,0.031
+S0442,Professions and Applied Sciences;Social Sciences,,0.028
+S0443,Computer Science;Interdisciplinary and Other,,0.027
+S0444,Business and Management;Professions and Applied Sciences,3.2,0.027
+S0445,Humanities;Professions and Applied Sciences,,0.208
+S0446,Humanities;Professions and Applied Sciences,,0.018
+S0447,Education;Professions and Applied Sciences,,0.028
+S0448,Business and Management;Professions and Applied Sciences,,0.047
+S0449,Education;Interdisciplinary and Other,3.0,0.079
+S0450,Humanities;Professions and Applied Sciences,,0.346
+S0451,Education;Professions and Applied Sciences,1.5,0.039
+S0452,Interdisciplinary and Other;Professions and Applied Sciences,1.5,0.111
+S0453,Humanities;Interdisciplinary and Other,,0.216
+S0454,Business and Management;Professions and Applied Sciences,,0.047
+S0455,Mathematics & Statistics;Professions and Applied Sciences,,0.031
+S0456,Business and Management;Professions and Applied Sciences,1.5,0.228
+S0457,Business and Management;Professions and Applied Sciences,7.0,0.018
+S0458,Business and Management;Interdisciplinary and Other,,0.088
+S0459,Professions and Applied Sciences;Social Sciences,,0.09
+S0460,Mathematics & Statistics;Social Sciences,6.0,0.121
+S0461,Professions and Applied Sciences;Social Sciences,,0.069
+S0462,Business and Management;Social Sciences,0.5,0.088
+S0463,Business and Management;Mathematics & Statistics,,0.148
+S0464,Education;Humanities,3.0,0.227
+S0465,Business and Management;Professions and Applied Sciences,4.2,0.049
+S0466,Business and Management;Professions and Applied Sciences,,0.009
+S0467,Education;Interdisciplinary and Other,1.5,0.049
+S0468,Humanities;Professions and Applied Sciences,2.2,0.013
+S0469,Business and Management;Education,3.0,0.083
+S0470,Business and Management;Professions and Applied Sciences,0.5,0.055
+S0471,Professions and Applied Sciences,7.0,0.064
+S0472,Business and Management;Education,,0.062
+S0473,Humanities;Interdisciplinary and Other,,0.348
+S0474,Business and Management;Professions and Applied Sciences,3.0,0.03
+S0475,Education;Interdisciplinary and Other,,
+S0476,Professions and Applied Sciences;Social Sciences,2.2,0.109
+S0477,Business and Management;Professions and Applied Sciences,3.0,0.031
+S0478,Mathematics & Statistics;Professions and Applied Sciences,,0.06
+S0479,Humanities;Interdisciplinary and Other,3.0,0.152
+S0480,Humanities;Interdisciplinary and Other,,0.088
+S0481,Education;Humanities,,0.062
+S0482,Medical Pre-Medical;Professions and Applied Sciences,,0.096
+S0483,Business and Management;Professions and Applied Sciences,5.0,0.099
+S0484,Education;Social Sciences,10.0,0.239
+S0485,Education;Professions and Applied Sciences,6.0,0.083
+S0486,Medical Pre-Medical;Professions and Applied Sciences,1.5,0.087
+S0487,Interdisciplinary and Other;Professions and Applied Sciences,,0.028
+S0488,Business and Management;Education,,0.137
+S0489,Interdisciplinary and Other;Professions and Applied Sciences,3.0,0.03
+S0490,Business and Management;Professions and Applied Sciences,3.0,0.269
+S0491,Physical Sciences;Professions and Applied Sciences,,0.114
+S0492,Business and Management,3.0,0.432
+S0493,Business and Management;Professions and Applied Sciences,1.5,0.113
+S0494,Interdisciplinary and Other;Professions and Applied Sciences,1.5,0.116
+S0495,Professions and Applied Sciences,,0.008
+S0496,Business and Management;Education,,0.446
+S0497,Mathematics & Statistics;Professions and Applied Sciences,,0.05
+S0498,Education;Humanities,,0.127
+S0499,Interdisciplinary and Other;Social Sciences,3.0,0.108
+S0500,Education;Interdisciplinary and Other,,0.036
+S0501,Mathematics & Statistics;Professions and Applied Sciences,0.5,0.149
+S0502,Business and Management;Computer Science,3.0,0.165
+S0503,Business and Management;Education,,0.035
+S0504,Professions and Applied Sciences;Social Sciences,3.0,0.236
+S0505,Business and Management;Humanities,,0.223
+S0506,Humanities;Interdisciplinary and Other,,0.195
+S0507,Education;Interdisciplinary and Other,,0.029
+S0508,Computer Science;Education,,0.094
+S0509,Computer Science;Medical Pre-Medical,,0.2
+S0510,Interdisciplinary and Other;Professions and Applied Sciences,,0.057
+S0511,Business and Management;Humanities,,0.277
+S0512,Business and Management;Humanities,,0.362
+S0513,Humanities;Interdisciplinary and Other,,0.062
+S0514,Interdisciplinary and Other;Medical Pre-Medical,,0.133
+S0515,Humanities;Interdisciplinary and Other,,0.323
+S0516,Education;Interdisciplinary and Other,,0.491
+S0517,Business and Management;Professions and Applied Sciences,,0.083
+S0518,Humanities;Interdisciplinary and Other,,0.255
+S0519,Business and Management;Professions and Applied Sciences,,0.109
+S0520,Humanities;Professions and Applied Sciences,,0.146
+S0521,Medical Pre-Medical;Professions and Applied Sciences,,0.018
+S0522,Business and Management;Humanities,,0.099
+S0523,Interdisciplinary and Other;Mathematics & Statistics,,0.161
+S0524,Computer Science;Education,,0.031
+S0525,Humanities;Mathematics & Statistics,,0.114
+S0526,Medical Pre-Medical;Professions and Applied Sciences,,0.024
+S0527,Humanities;Medical Pre-Medical,,0.444
+S0528,Education;Medical Pre-Medical,,0.071
+S0529,Business and Management;Professions and Applied Sciences,,0.012
+S0530,Humanities;Interdisciplinary and Other,,0.048
+S0531,Education;Interdisciplinary and Other,,0.137
+S0532,Education;Mathematics & Statistics,,0.101
+S0533,Business and Management;Professions and Applied Sciences,,0.013
+S0534,Business and Management;Professions and Applied Sciences,,0.008
+S0535,Education;Mathematics & Statistics,,0.054
+S0536,Business and Management;Medical Pre-Medical,,0.21
+S0537,Business and Management;Humanities,,0.023
+S0538,Business and Management;Education,,0.305
+S0539,Humanities;Interdisciplinary and Other,,0.147
+S0540,Physical Sciences;Professions and Applied Sciences,,0.036
+S0541,Interdisciplinary and Other;Physical Sciences,,0.045
+S0542,Humanities;Medical Pre-Medical,,0.333
+S0543,Education;Humanities,0.5,0.08
+S0544,Humanities;Interdisciplinary and Other,,0.045
+S0545,Humanities;Interdisciplinary and Other,,0.125
+S0546,Business and Management;Professions and Applied Sciences,,0.018
+S0547,Business and Management;Medical Pre-Medical,,0.029
+S0548,Business and Management;Professions and Applied Sciences,,0.018
+S0549,Humanities;Interdisciplinary and Other,,0.088
+S0550,Business and Management;Professions and Applied Sciences,5.0,0.404
+S0551,Education,,0.381
+S0552,Humanities;Social Sciences,3.0,0.164
+S0553,Education;Professions and Applied Sciences,,0.151
+S0554,Business and Management;Education,3.0,0.173
+S0555,Education;Medical Pre-Medical,3.0,0.122
+S0556,Humanities;Professions and Applied Sciences,1.5,0.182
+S0557,Humanities;Professions and Applied Sciences,3.0,0.038
+S0558,Computer Science;Interdisciplinary and Other,,0.051
+S0559,Business and Management;Education,3.0,0.088
+S0560,Humanities;Interdisciplinary and Other,,0.038
+S0561,Education;Humanities,5.0,0.173
+S0562,Education;Medical Pre-Medical,,0.036
+S0563,Education;Social Sciences,5.0,0.218
+S0564,Business and Management;Professions and Applied Sciences,3.0,0.122
+S0565,Education;Professions and Applied Sciences,1.5,0.052
+S0566,Business and Management;Computer Science,3.0,0.282
+S0567,Business and Management;Professions and Applied Sciences,,0.016
+S0568,Business and Management;Education,1.5,0.202
+S0569,Business and Management;Professions and Applied Sciences,6.0,0.123
+S0570,Business and Management;Education,,0.033
+S0571,Business and Management;Interdisciplinary and Other,3.0,0.057
+S0572,Professions and Applied Sciences;Social Sciences,,0.062
+S0573,Education;Professions and Applied Sciences,,0.118
+S0574,Education;Professions and Applied Sciences,,0.044
+S0575,Interdisciplinary and Other;Professions and Applied Sciences,5.0,0.284
+S0576,Business and Management;Education,,0.083
+S0577,Education;Professions and Applied Sciences,3.0,0.111
+S0578,Professions and Applied Sciences;Social Sciences,,0.065
+S0579,Humanities;Interdisciplinary and Other,,0.069
+S0580,Business and Management;Humanities,,0.036
+S0581,Education,,0.192
+S0582,Business and Management;Computer Science,,0.075
+S0583,Humanities;Professions and Applied Sciences,5.2,0.231
+S0584,Education,,0.036
+S0585,Education;Professions and Applied Sciences,,0.029
+S0586,Business and Management;Computer Science,1.5,0.043
+S0587,Humanities;Interdisciplinary and Other,,0.12
+S0588,Business and Management;Education,3.0,0.018
+S0589,Business and Management;Computer Science,3.0,0.107
+S0590,Computer Science;Education,,0.32
+S0591,Education;Mathematics & Statistics,,0.308
+S0592,Computer Science;Education,,0.253
+S0593,Computer Science;Interdisciplinary and Other,,0.059
+S0594,Business and Management;Professions and Applied Sciences,4.0,0.024
+S0595,Education;Interdisciplinary and Other,10.0,0.398
+S0596,Computer Science;Professions and Applied Sciences,3.0,0.103
+S0597,Business and Management;Professions and Applied Sciences,,0.025
+S0598,Education;Professions and Applied Sciences,3.0,0.201
+S0599,Humanities;Social Sciences,3.0,0.062
+S0600,Medical Pre-Medical;Social Sciences,1.5,0.067
+S0601,Humanities;Medical Pre-Medical,,0.055
+S0602,Mathematics & Statistics;Professions and Applied Sciences,,0.018
+S0603,Professions and Applied Sciences;Social Sciences,3.0,0.102
+S0604,Business and Management;Education,1.5,0.051
+S0605,Computer Science;Professions and Applied Sciences,5.0,0.427
+S0606,Education;Professions and Applied Sciences,,0.144
+S0607,Education;Social Sciences,3.0,0.176
+S0608,Interdisciplinary and Other;Professions and Applied Sciences,0.5,0.022
+S0609,Education;Social Sciences,,0.051
+S0610,Business and Management;Professions and Applied Sciences,2.2,0.081
+S0611,Mathematics & Statistics;Social Sciences,,0.082
+S0612,Education;Professions and Applied Sciences,,0.037
+S0613,Education;Professions and Applied Sciences,,0.061
+S0614,Mathematics & Statistics;Professions and Applied Sciences,3.0,0.129
+S0615,Education;Mathematics & Statistics,,0.057
+S0616,Education;Interdisciplinary and Other,2.2,0.184
+S0617,Computer Science;Education,,0.282
+S0618,Education;Professions and Applied Sciences,,0.076
+S0619,Business and Management;Social Sciences,,0.025
+S0620,Education;Professions and Applied Sciences,,0.011
+S0621,Education;Mathematics & Statistics,1.5,0.025
+S0622,Interdisciplinary and Other;Professions and Applied Sciences,,0.076
+S0623,Education;Humanities,3.0,0.063
+S0624,Humanities;Social Sciences,1.5,0.36
+S0625,Education;Social Sciences,0.5,0.05
+S0626,Education;Professions and Applied Sciences,3.0,0.029
+S0627,Education;Humanities,,0.063
+S0628,Business and Management;Professions and Applied Sciences,0.5,0.141
+S0629,Professions and Applied Sciences;Social Sciences,5.0,0.098
+S0630,Professions and Applied Sciences;Social Sciences,5.0,0.113
+S0631,Education,1.5,0.031
+S0632,Business and Management;Interdisciplinary and Other,0.5,0.069
+S0633,Humanities;Professions and Applied Sciences,3.0,0.073
+S0634,Business and Management;Interdisciplinary and Other,,0.082
+S0635,Business and Management;Education,4.0,0.068
+S0636,Education;Professions and Applied Sciences,,0.067
+S0637,Business and Management;Professions and Applied Sciences,,0.072
+S0638,Computer Science;Education,,0.199
+S0639,Interdisciplinary and Other;Professions and Applied Sciences,,0.024
+S0640,Education;Professions and Applied Sciences,,0.017
+S0641,Education;Professions and Applied Sciences,,0.02
+S0642,Business and Management;Professions and Applied Sciences,,0.005
+S0643,Interdisciplinary and Other;Professions and Applied Sciences,,0.043
+S0644,Business and Management;Computer Science,,0.047
+S0645,Education;Professions and Applied Sciences,3.0,0.165
+S0646,Education;Social Sciences,1.5,0.047
+S0647,Interdisciplinary and Other;Professions and Applied Sciences,5.0,0.038
+S0648,Computer Science;Education,3.0,0.171
+S0649,Business and Management;Education,3.0,0.033
+S0650,Medical Pre-Medical;Social Sciences,3.0,0.053
+S0651,Education;Professions and Applied Sciences,3.0,0.126
+S0652,Education;Professions and Applied Sciences,3.0,0.039
+S0653,Humanities;Professions and Applied Sciences,3.0,0.101
+S0654,Business and Management;Professions and Applied Sciences,1.5,0.015
+S0655,Business and Management;Professions and Applied Sciences,,0.015
+S0656,Education;Professions and Applied Sciences,10.0,0.121
+S0657,Education;Professions and Applied Sciences,7.0,0.073
+S0658,Business and Management;Interdisciplinary and Other,1.5,0.095
+S0659,Education;Mathematics & Statistics,2.2,0.219
+S0660,Education;Mathematics & Statistics,,0.066
+S0661,Education;Professions and Applied Sciences,,
+S0662,Education,,0.252
+S0663,Education;Professions and Applied Sciences,,0.27
+S0664,Humanities;Professions and Applied Sciences,2.2,0.081
+S0665,Interdisciplinary and Other;Professions and Applied Sciences,2.2,0.06
+S0666,Education,2.2,0.099
+S0667,Computer Science;Education,3.0,0.086
+S0668,Professions and Applied Sciences;Social Sciences,3.0,0.038
+S0669,Business and Management;Interdisciplinary and Other,,
+S0670,Computer Science;Professions and Applied Sciences,1.5,0.037
+S0671,Interdisciplinary and Other;Medical Pre-Medical,,0.054
+S0672,Business and Management;Professions and Applied Sciences,3.0,0.062
+S0673,Education;Professions and Applied Sciences,3.0,0.029
+S0674,Computer Science;Professions and Applied Sciences,3.0,0.034
+S0675,Education;Humanities,,0.037
+S0676,Business and Management;Professions and Applied Sciences,,0.058
+S0677,Computer Science;Education,,0.021
+S0678,Business and Management;Professions and Applied Sciences,5.0,0.079
+S0679,Education;Mathematics & Statistics,0.5,0.038
+S0680,Education;Mathematics & Statistics,3.0,0.05
+S0681,Business and Management;Education,,0.026
+S0682,Education;Humanities,,0.074
+S0683,Interdisciplinary and Other;Professions and Applied Sciences,3.0,0.207
+S0684,Education;Humanities,,
+S0685,Business and Management;Professions and Applied Sciences,3.0,0.025
+S0686,Professions and Applied Sciences;Social Sciences,,0.02
+S0687,Business and Management;Humanities,,0.024
+S0688,Humanities;Interdisciplinary and Other,,0.147
+S0689,Business and Management;Professions and Applied Sciences,3.0,0.048
+S0690,Medical Pre-Medical;Professions and Applied Sciences,1.5,0.22
+S0691,Business and Management;Education,3.0,0.101
+S0692,Education;Mathematics & Statistics,3.0,0.049
+S0693,Education;Mathematics & Statistics,1.5,0.095
+S0694,Education,1.5,0.053
+S0695,Humanities;Interdisciplinary and Other,,0.246
+S0696,Business and Management;Education,3.0,0.18
+S0697,Humanities;Interdisciplinary and Other,,0.126
+S0698,Business and Management;Professions and Applied Sciences,,0.005
+S0699,Education;Interdisciplinary and Other,3.0,0.066
+S0700,Business and Management;Education,4.2,0.04
+S0701,Education;Humanities,,0.072
+S0702,Education,,0.156
+S0703,Humanities;Interdisciplinary and Other,,
+S0704,Business and Management;Professions and Applied Sciences,1.5,0.049
+S0705,Business and Management;Education,1.5,0.035
+S0706,Humanities;Professions and Applied Sciences,3.0,0.018
+S0707,Business and Management;Professions and Applied Sciences,1.5,0.042
+S0708,Business and Management;Professions and Applied Sciences,,0.015
+S0709,Business and Management;Professions and Applied Sciences,,0.02
+S0710,Business and Management;Education,,0.074
+S0711,Business and Management;Professions and Applied Sciences,3.0,0.045
+S0712,Humanities;Interdisciplinary and Other,,0.043
+S0713,Education;Interdisciplinary and Other,,0.021
+S0714,Business and Management;Professions and Applied Sciences,3.0,0.009
+S0715,Professions and Applied Sciences;Social Sciences,3.0,0.067
+S0716,Education;Professions and Applied Sciences,,0.053
+S0717,Business and Management;Interdisciplinary and Other,1.5,0.12
+S0718,Humanities;Professions and Applied Sciences,2.2,0.077
+S0719,Humanities,3.0,0.258
+S0720,Education;Interdisciplinary and Other,,0.113
+S0721,Humanities;Professions and Applied Sciences,,0.145
+S0722,Professions and Applied Sciences;Social Sciences,1.5,0.035
+S0723,Business and Management;Interdisciplinary and Other,,0.016
+S0724,Business and Management;Professions and Applied Sciences,7.0,0.086
+S0725,Humanities;Professions and Applied Sciences,,0.052
+S0726,Business and Management;Interdisciplinary and Other,,0.078
+S0727,Education;Interdisciplinary and Other,1.5,0.362
+S0728,Business and Management;Professions and Applied Sciences,,0.062
+S0729,Computer Science;Education,5.0,0.151
+S0730,Education;Mathematics & Statistics,,0.052
+S0731,Physical Sciences;Professions and Applied Sciences,,0.023
+S0732,Education;Humanities,3.0,0.064
+S0733,Education;Mathematics & Statistics,3.0,0.067
+S0734,Education;Professions and Applied Sciences,7.0,0.477
+S0735,Education;Interdisciplinary and Other,5.0,0.014
+S0736,Mathematics & Statistics;Professions and Applied Sciences,,0.033
+S0737,Education;Mathematics & Statistics,0.5,0.061
+S0738,Business and Management;Education,,0.041
+S0739,Education,,0.028
+S0740,Education;Interdisciplinary and Other,,0.044
+S0741,Education;Medical Pre-Medical,,0.021
+S0742,Interdisciplinary and Other,,0.047
+S0743,Medical Pre-Medical;Professions and Applied Sciences,,0.102
+S0744,Business and Management;Interdisciplinary and Other,,0.026
+S0745,Business and Management;Professions and Applied Sciences,3.0,0.015
+S0746,Business and Management,3.0,0.12
+S0747,Humanities;Interdisciplinary and Other,3.0,0.056
+S0748,Humanities;Interdisciplinary and Other,,0.036
+S0749,Interdisciplinary and Other,,0.017
+S0750,Business and Management;Computer Science,7.0,0.041
+S0751,Humanities;Professions and Applied Sciences,3.0,0.038
+S0752,Humanities;Professions and Applied Sciences,3.0,0.026
+S0753,Education,,0.032
+S0754,Humanities;Professions and Applied Sciences,,0.013
+S0755,Education;Professions and Applied Sciences,,0.017
+S0756,Business and Management;Humanities,7.0,0.137
+S0757,Computer Science;Professions and Applied Sciences,,0.027
+S0758,Business and Management;Professions and Applied Sciences,2.2,0.015
+S0759,Business and Management;Mathematics & Statistics,,0.029
+S0760,Computer Science;Professions and Applied Sciences,5.0,0.073
+S0761,Business and Management;Professions and Applied Sciences,10.0,0.032
+S0762,Humanities;Professions and Applied Sciences,,0.02
+S0763,Education;Interdisciplinary and Other,3.0,0.023
+S0764,Business and Management;Professions and Applied Sciences,3.0,0.025
+S0765,Business and Management;Humanities,,0.059
+S0766,Education;Professions and Applied Sciences,1.5,0.013
+S0767,Humanities;Interdisciplinary and Other,,0.054
+S0768,Education;Professions and Applied Sciences,3.0,0.022
+S0769,Humanities;Mathematics & Statistics,,0.046
+S0770,Medical Pre-Medical;Professions and Applied Sciences,1.5,0.038
+S0771,Education;Interdisciplinary and Other,4.0,0.049
+S0772,Education;Professions and Applied Sciences,,0.087
+S0773,Computer Science;Physical Sciences,,0.157
+S0774,Education,3.0,0.044
+S0775,Education;Professions and Applied Sciences,3.0,0.07
+S0776,Education,1.5,0.05
+S0777,Education;Mathematics & Statistics,,0.029
+S0778,Business and Management;Education,5.0,0.071
+S0779,Humanities;Interdisciplinary and Other,,0.035
+S0780,Computer Science;Humanities,,0.02
+S0781,Business and Management;Medical Pre-Medical,3.0,0.012
+S0782,Business and Management;Professions and Applied Sciences,1.5,0.021
+S0783,Business and Management;Education,,0.048
+S0784,Business and Management;Education,,0.026
+S0785,Business and Management;Education,3.0,0.09
+S0786,Education;Professions and Applied Sciences,1.5,0.012
+S0787,Humanities;Professions and Applied Sciences,3.0,0.29
+S0788,Education;Professions and Applied Sciences,,0.068
+S0789,Education;Mathematics & Statistics,1.0,0.082
+S0790,Education;Professions and Applied Sciences,,0.059
+S0791,Education;Interdisciplinary and Other,,0.067
+S0792,Computer Science;Humanities,,0.03
+S0793,Education;Professions and Applied Sciences,,0.064
+S0794,Interdisciplinary and Other,,0.044
+S0795,Education;Medical Pre-Medical,,0.138
+S0796,Computer Science;Professions and Applied Sciences,,0.03
+S0797,Business and Management;Education,,0.019
+S0798,Education,4.0,0.2
+S0799,Computer Science;Professions and Applied Sciences,1.5,0.091
+S0800,Business and Management;Mathematics & Statistics,3.0,0.039
+S0801,Education;Mathematics & Statistics,3.2,0.133
+S0802,Education,1.5,0.034
+S0803,Business and Management;Professions and Applied Sciences,3.0,0.129
+S0804,Interdisciplinary and Other;Professions and Applied Sciences,4.2,0.079
+S0805,Business and Management;Interdisciplinary and Other,1.5,0.02
+S0806,Education,3.0,0.032
+S0807,Business and Management;Social Sciences,,0.184
+S0808,Education,,0.019
+S0809,Computer Science;Professions and Applied Sciences,10.0,0.16
+S0810,Business and Management;Professions and Applied Sciences,1.5,0.095
+S0811,Business and Management;Professions and Applied Sciences,1.5,0.004
+S0812,Medical Pre-Medical;Professions and Applied Sciences,,0.049
+S0813,Humanities;Medical Pre-Medical,1.5,0.083
+S0814,Education;Professions and Applied Sciences,,0.019
+S0815,Education;Medical Pre-Medical,,0.057
+S0816,Business and Management;Interdisciplinary and Other,,0.03
+S0817,Business and Management;Education,,0.019
+S0818,Education,3.0,0.308
+S0819,Business and Management;Medical Pre-Medical,2.2,0.034
+S0820,Professions and Applied Sciences;Social Sciences,1.5,
+S0821,Humanities;Interdisciplinary and Other,4.0,0.057
+S0822,Interdisciplinary and Other;Professions and Applied Sciences,,0.053
+S0823,Education;Medical Pre-Medical,7.0,0.061
+S0824,Business and Management;Medical Pre-Medical,,0.029
+S0825,Education,,0.03
+S0826,Physical Sciences;Professions and Applied Sciences,1.5,0.042
+S0827,Business and Management;Professions and Applied Sciences,2.2,0.218
+S0828,Computer Science;Education,3.0,0.037
+S0829,Business and Management;Professions and Applied Sciences,,0.03
+S0830,Education;Mathematics & Statistics,0.5,0.043
+S0831,Business and Management;Interdisciplinary and Other,0.5,0.028
+S0832,Education;Professions and Applied Sciences,,0.073
+S0833,Computer Science;Education,,0.128
+S0834,Humanities;Interdisciplinary and Other,,0.038
+S0835,Education,,0.022
+S0836,Business and Management;Education,,0.03
+S0837,Education;Medical Pre-Medical,2.2,0.068
+S0838,Education;Professions and Applied Sciences,3.0,0.045
+S0839,Interdisciplinary and Other;Mathematics & Statistics,,0.028
+S0840,Business and Management;Interdisciplinary and Other,7.0,0.057
+S0841,Business and Management;Interdisciplinary and Other,3.0,0.08
+S0842,Computer Science;Professions and Applied Sciences,,0.114
+S0843,Business and Management;Social Sciences,,0.03
+S0844,Interdisciplinary and Other;Professions and Applied Sciences,,0.039
+S0845,Interdisciplinary and Other,,0.059
+S0846,Education;Mathematics & Statistics,1.0,0.025
+S0847,Business and Management;Education,2.2,0.026
+S0848,Computer Science;Professions and Applied Sciences,,0.378
+S0849,Business and Management;Computer Science,1.5,0.067
+S0850,Interdisciplinary and Other;Mathematics & Statistics,6.5,0.045
+S0851,Business and Management;Interdisciplinary and Other,,0.038
+S0852,Education,0.5,0.035
+S0853,Humanities;Interdisciplinary and Other,,0.043
+S0854,Interdisciplinary and Other;Professions and Applied Sciences,5.0,0.088
+S0855,Humanities;Social Sciences,1.5,0.036
+S0856,Interdisciplinary and Other,,0.016
+S0857,Medical Pre-Medical;Professions and Applied Sciences,4.0,0.087
+S0858,Mathematics & Statistics;Medical Pre-Medical,3.0,0.161
+S0859,Humanities;Professions and Applied Sciences,1.5,0.469
+S0860,Medical Pre-Medical;Professions and Applied Sciences,3.0,0.241
+S0861,Computer Science;Interdisciplinary and Other,,0.021
+S0862,Interdisciplinary and Other;Professions and Applied Sciences,,0.051
+S0863,Computer Science;Social Sciences,,0.044
+S0864,Business and Management;Computer Science,,0.042
+S0865,Humanities;Professions and Applied Sciences,,0.013
+S0866,Business and Management;Education,,0.016
+S0867,Business and Management;Education,,0.032
+S0868,Interdisciplinary and Other;Medical Pre-Medical,,
+S0869,Business and Management;Mathematics & Statistics,,0.061
+S0870,Business and Management;Education,,0.08
+S0871,Business and Management;Professions and Applied Sciences,3.0,0.103
+S0872,Humanities;Medical Pre-Medical,3.0,0.207
+S0873,Humanities;Professions and Applied Sciences,1.5,0.05
+S0874,Mathematics & Statistics;Social Sciences,,0.091
+S0875,Interdisciplinary and Other;Professions and Applied Sciences,,0.044
+S0876,Education;Humanities,1.5,0.161
+S0877,Humanities;Mathematics & Statistics,1.5,0.071
+S0878,Business and Management;Professions and Applied Sciences,,0.003
+S0879,Education;Humanities,6.5,0.078
+S0880,Interdisciplinary and Other,,0.013
+S0881,Business and Management;Professions and Applied Sciences,5.0,0.01
+S0882,Business and Management;Social Sciences,,0.024
+S0883,Humanities;Medical Pre-Medical,1.5,0.034
+S0884,Business and Management;Humanities,5.0,0.014
+S0885,Education;Interdisciplinary and Other,1.5,0.101
+S0886,Business and Management;Humanities,2.2,0.108
+S0887,Humanities,4.0,0.022
+S0888,Humanities;Interdisciplinary and Other,1.5,0.044
+S0889,Interdisciplinary and Other;Professions and Applied Sciences,6.0,0.042
+S0890,Education;Mathematics & Statistics,3.0,0.197
+S0891,Humanities;Mathematics & Statistics,3.0,0.142
+S0892,Business and Management;Education,7.0,0.051
+S0893,Computer Science;Education,,0.042
+S0894,Professions and Applied Sciences;Social Sciences,3.0,0.063
+S0895,Humanities;Mathematics & Statistics,2.2,0.081
+S0896,Business and Management;Professions and Applied Sciences,,0.027
+S0897,Medical Pre-Medical;Professions and Applied Sciences,1.5,0.06
+S0898,Education;Humanities,3.0,0.034
+S0899,Humanities;Medical Pre-Medical,1.5,0.026
+S0900,Business and Management;Humanities,1.5,0.165
+S0901,Humanities,,0.272
+S0902,Humanities;Professions and Applied Sciences,,0.01
+S0903,Humanities;Professions and Applied Sciences,7.0,0.034
+S0904,Education;Humanities,3.0,0.165
+S0905,Humanities;Professions and Applied Sciences,1.5,0.078
+S0906,Humanities;Medical Pre-Medical,1.5,0.158
+S0907,Humanities;Medical Pre-Medical,3.0,0.062
+S0908,Humanities;Interdisciplinary and Other,4.0,0.102
+S0909,Business and Management;Education,,0.167
+S0910,Humanities;Medical Pre-Medical,3.0,0.064
+S0911,Medical Pre-Medical;Social Sciences,3.0,0.211
+S0912,Humanities;Medical Pre-Medical,2.2,0.034
+S0913,Education;Humanities,3.0,0.186
+S0914,Interdisciplinary and Other;Social Sciences,1.0,0.046
+S0915,Humanities;Medical Pre-Medical,1.5,0.252
+S0916,Medical Pre-Medical;Professions and Applied Sciences,1.5,0.132
+S0917,Education;Interdisciplinary and Other,,0.027
+S0918,Humanities;Professions and Applied Sciences,1.5,0.016
+S0919,Education;Social Sciences,,0.018
+S0920,Education;Mathematics & Statistics,1.5,0.152
+S0921,Education;Humanities,3.0,0.096
+S0922,Humanities;Professions and Applied Sciences,3.0,0.071
+S0923,Humanities;Social Sciences,1.5,0.066
+S0924,Education;Humanities,2.2,0.111
+S0925,Computer Science;Humanities,1.5,0.072
+S0926,Education;Humanities,3.0,0.028
+S0927,Interdisciplinary and Other;Social Sciences,3.0,0.035
+S0928,Business and Management,,0.033
+S0929,Medical Pre-Medical;Professions and Applied Sciences,,0.034
+S0930,Business and Management,7.0,0.02
+S0931,Business and Management;Social Sciences,3.0,0.054
+S0932,Computer Science;Humanities,,0.079
+S0933,Humanities;Interdisciplinary and Other,3.0,0.035
+S0934,Business and Management;Professions and Applied Sciences,,0.048
+S0935,Interdisciplinary and Other;Professions and Applied Sciences,,0.028
+S0936,Humanities;Interdisciplinary and Other,3.0,0.087
+S0937,Education;Humanities,,0.093
+S0938,Humanities;Professions and Applied Sciences,3.0,0.14
+S0939,Humanities;Professions and Applied Sciences,1.5,0.058
+S0940,Humanities;Professions and Applied Sciences,3.0,0.221
+S0941,Business and Management;Humanities,3.0,0.131
+S0942,Interdisciplinary and Other;Professions and Applied Sciences,,0.017
+S0943,Education,,0.027
+S0944,Business and Management;Education,1.5,0.056
+S0945,Humanities;Interdisciplinary and Other,,0.079
+S0946,Education,,0.077
+S0947,Education;Professions and Applied Sciences,,0.128
+S0948,Education;Professions and Applied Sciences,,0.014
+S0949,Education;Professions and Applied Sciences,,0.078
+S0950,Humanities;Interdisciplinary and Other,5.0,0.162
+S0951,Computer Science;Professions and Applied Sciences,1.5,0.022
+S0952,Business and Management;Professions and Applied Sciences,3.0,0.086
+S0953,Computer Science;Professions and Applied Sciences,1.5,0.03
+S0954,Education;Interdisciplinary and Other,,0.016
+S0955,Business and Management;Humanities,1.5,0.043
+S0956,Business and Management;Humanities,1.5,0.099
+S0957,Education;Interdisciplinary and Other,,0.028
+S0958,Mathematics & Statistics;Professions and Applied Sciences,3.0,0.077
+S0959,Business and Management;Education,5.0,0.032
+S0960,Business and Management;Professions and Applied Sciences,,0.045
+S0961,Education;Interdisciplinary and Other,0.5,0.038
+S0962,Education,3.0,0.052
+S0963,Education;Professions and Applied Sciences,,0.012
+S0964,Business and Management;Education,,0.029
+S0965,Business and Management;Professions and Applied Sciences,,0.03
+S0966,Business and Management;Professions and Applied Sciences,3.0,0.043
+S0967,Education;Professions and Applied Sciences,3.0,0.047
+S0968,Education;Professions and Applied Sciences,3.0,0.085
+S0969,Professions and Applied Sciences,3.0,0.011
+S0970,Business and Management;Professions and Applied Sciences,0.5,0.054
+S0971,Education;Interdisciplinary and Other,,0.03
+S0972,Medical Pre-Medical;Professions and Applied Sciences,0.5,0.034
+S0973,Education;Professions and Applied Sciences,,0.102
+S0974,Business and Management;Social Sciences,,0.014
+S0975,Education;Interdisciplinary and Other,,0.042
+S0976,Professions and Applied Sciences,7.0,0.036
+S0977,Computer Science;Professions and Applied Sciences,,0.018
+S0978,Business and Management;Professions and Applied Sciences,,0.019
+S0979,Education,,0.103
+S0980,Business and Management;Education,,0.034
+S0981,Humanities;Professions and Applied Sciences,,0.018
+S0982,Education;Interdisciplinary and Other,,0.04
+S0983,Computer Science;Professions and Applied Sciences,,0.024
+S0984,Professions and Applied Sciences;Social Sciences,3.0,0.103
+S0985,Education;Interdisciplinary and Other,,0.033
+S0986,Humanities;Professions and Applied Sciences,,0.035
+S0987,Education;Interdisciplinary and Other,,0.036
+S0988,Education;Interdisciplinary and Other,,0.019
+S0989,Business and Management;Education,,0.05
+S0990,Business and Management;Education,7.0,0.014
+S0991,Computer Science;Humanities,,0.136
+S0992,Mathematics & Statistics;Professions and Applied Sciences,1.5,0.067
+S0993,Business and Management;Professions and Applied Sciences,,0.038
+S0994,Business and Management;Education,,0.191
+S0995,Business and Management;Professions and Applied Sciences,5.0,0.053
+S0996,Professions and Applied Sciences,1.5,0.136
+S0997,Education;Professions and Applied Sciences,0.5,0.036
+S0998,Humanities;Interdisciplinary and Other,,0.088
+S0999,Computer Science;Education,,
+S1000,Education,3.0,0.057
+S1001,Education;Interdisciplinary and Other,3.0,0.018
+S1002,Education,,0.039
+S1003,Professions and Applied Sciences,,0.026
+S1004,Business and Management;Professions and Applied Sciences,3.0,0.021
+S1005,Business and Management;Professions and Applied Sciences,4.0,0.018
+S1006,Computer Science;Professions and Applied Sciences,,0.036
+S1007,Mathematics & Statistics;Professions and Applied Sciences,,
+S1008,Interdisciplinary and Other;Professions and Applied Sciences,3.0,0.024
+S1009,Education,3.0,0.062
+S1010,Humanities;Professions and Applied Sciences,5.0,0.087
+S1011,Business and Management;Education,3.0,0.033
+S1012,Computer Science;Education,,0.025
+S1013,Business and Management;Computer Science,,0.194
+S1014,Computer Science;Education,,0.031
+S1015,Education;Humanities,,0.217
+S1016,Education,,0.026
+S1017,Education;Humanities,,0.065
+S1018,Humanities;Professions and Applied Sciences,3.0,0.072
+S1019,Business and Management;Computer Science,0.5,
+S1020,Business and Management;Education,,0.046
+S1021,Education,1.5,0.032
+S1022,Education;Mathematics & Statistics,3.0,0.095
+S1023,Computer Science;Education,,0.023
+S1024,Humanities;Professions and Applied Sciences,2.2,0.078
+S1025,Business and Management;Education,3.0,0.07
+S1026,Business and Management;Professions and Applied Sciences,,0.056
+S1027,Education,,0.046
+S1028,Humanities;Professions and Applied Sciences,3.0,0.034
+S1029,Education;Professions and Applied Sciences,,0.039
+S1030,Interdisciplinary and Other;Professions and Applied Sciences,,0.013
+S1031,Business and Management;Professions and Applied Sciences,,0.01
+S1032,Business and Management;Education,3.0,0.044
+S1033,Professions and Applied Sciences;Social Sciences,5.0,0.128
+S1034,Education;Professions and Applied Sciences,,0.067
+S1035,Business and Management,3.0,0.116
+S1036,Business and Management;Professions and Applied Sciences,1.5,0.037
+S1037,Business and Management;Professions and Applied Sciences,3.0,0.067
+S1038,Interdisciplinary and Other;Professions and Applied Sciences,2.2,0.038
+S1039,Business and Management;Professions and Applied Sciences,,0.043
+S1040,Professions and Applied Sciences,,0.022
+S1041,Business and Management;Professions and Applied Sciences,,0.077
+S1042,Education,,0.084
+S1043,Education;Social Sciences,1.5,0.048
+S1044,Business and Management;Computer Science,,0.102
+S1045,Business and Management;Professions and Applied Sciences,,0.014
+S1046,Humanities,,0.206
+S1047,Education,3.0,0.02
+S1048,Business and Management;Professions and Applied Sciences,3.0,0.036
+S1049,Mathematics & Statistics;Professions and Applied Sciences,3.0,0.187
+S1050,Business and Management;Humanities,,0.023
+S1051,Interdisciplinary and Other;Social Sciences,10.0,0.079
+S1052,Computer Science;Humanities,,0.287
+S1053,Interdisciplinary and Other;Mathematics & Statistics,1.5,0.041
+S1054,Education,,0.029
+S1055,Humanities;Professions and Applied Sciences,6.0,0.036
+S1056,Business and Management;Interdisciplinary and Other,1.5,0.062
+S1057,Interdisciplinary and Other;Professions and Applied Sciences,1.5,0.058
+S1058,Interdisciplinary and Other,,0.032
+S1059,Interdisciplinary and Other;Professions and Applied Sciences,,0.014
+S1060,Business and Management;Professions and Applied Sciences,,0.034
+S1061,Business and Management;Education,,0.003
+S1062,Mathematics & Statistics;Professions and Applied Sciences,3.0,0.047
+S1063,Business and Management;Mathematics & Statistics,,0.073
+S1064,Education;Interdisciplinary and Other,,0.067
+S1065,Education;Professions and Applied Sciences,,0.025
+S1066,Medical Pre-Medical;Professions and Applied Sciences,1.5,0.015
+S1067,Business and Management;Professions and Applied Sciences,,
+S1068,Business and Management;Education,3.0,0.245
+S1069,Computer Science;Education,1.5,0.127
+S1070,Business and Management;Computer Science,3.0,0.046
+S1071,Business and Management;Computer Science,1.5,0.018
+S1072,Business and Management;Education,,0.054
+S1073,Interdisciplinary and Other;Professions and Applied Sciences,1.5,0.019
+S1074,Education;Humanities,,0.058
+S1075,Business and Management;Interdisciplinary and Other,5.2,0.036
+S1076,Education;Interdisciplinary and Other,,0.018
+S1077,Business and Management;Professions and Applied Sciences,,0.031
+S1078,Humanities;Social Sciences,4.0,0.146
+S1079,Education;Medical Pre-Medical,1.0,0.056
+S1080,Humanities;Medical Pre-Medical,,0.089
+S1081,Business and Management;Interdisciplinary and Other,,0.055
+S1082,Education;Interdisciplinary and Other,,0.03
+S1083,Business and Management;Professions and Applied Sciences,3.0,0.135
+S1084,Education,,0.046
+S1085,Business and Management;Mathematics & Statistics,,0.072
+S1086,Education,,0.086
+S1087,Education,5.0,0.198
+S1088,Education;Humanities,,0.021
+S1089,Business and Management;Professions and Applied Sciences,,0.017
+S1090,Business and Management;Computer Science,5.0,0.04
+S1091,Education;Professions and Applied Sciences,2.2,0.037
+S1092,Business and Management;Social Sciences,7.0,0.188
+S1093,Education;Humanities,,0.077
+S1094,Computer Science;Interdisciplinary and Other,,0.29
+S1095,Business and Management;Humanities,,0.11
+S1096,Education,3.0,0.036
+S1097,Business and Management;Education,,0.033
+S1098,Education,3.0,0.062
+S1099,Interdisciplinary and Other;Professions and Applied Sciences,1.5,0.017
+S1100,Education;Interdisciplinary and Other,,0.039
+S1101,Education;Interdisciplinary and Other,1.5,0.067
+S1102,Business and Management;Mathematics & Statistics,3.0,0.051
+S1103,Business and Management;Professions and Applied Sciences,7.0,0.034
+S1104,Interdisciplinary and Other;Professions and Applied Sciences,,0.05
+S1105,Education;Humanities,,0.033
+S1106,Education;Professions and Applied Sciences,3.0,0.17
+S1107,Professions and Applied Sciences;Social Sciences,,0.162
+S1108,Business and Management;Humanities,1.5,0.065
+S1109,Education;Professions and Applied Sciences,,0.151
+S1110,Humanities;Interdisciplinary and Other,5.8,0.069
+S1111,Interdisciplinary and Other;Medical Pre-Medical,,0.059
+S1112,Business and Management;Humanities,1.5,0.059
+S1113,Humanities,7.5,0.102
+S1114,Business and Management;Professions and Applied Sciences,3.0,0.005
+S1115,Business and Management;Professions and Applied Sciences,,
+S1116,Education;Humanities,2.2,0.235
+S1117,Computer Science;Education,,0.068
+S1118,Business and Management;Computer Science,7.0,0.051
+S1119,Education;Professions and Applied Sciences,3.0,0.078
+S1120,Education;Humanities,3.0,0.176
+S1121,Interdisciplinary and Other;Professions and Applied Sciences,3.0,0.027
+S1122,Business and Management;Education,0.5,0.049
+S1123,Interdisciplinary and Other,,0.008
+S1124,Education;Humanities,1.5,0.042
+S1125,Education;Professions and Applied Sciences,3.0,0.175
+S1126,Business and Management;Education,,0.037
+S1127,Education;Interdisciplinary and Other,,0.018
+S1128,Humanities;Interdisciplinary and Other,,0.039
+S1129,Education;Interdisciplinary and Other,,0.034
+S1130,Business and Management;Humanities,,0.064
+S1131,Computer Science;Professions and Applied Sciences,5.0,0.031
+S1132,Humanities;Interdisciplinary and Other,3.0,0.075
+S1133,Computer Science;Professions and Applied Sciences,,0.021
+S1134,Education;Mathematics & Statistics,,0.018
+S1135,Business and Management;Education,,0.022
+S1136,Business and Management;Education,0.5,0.11
+S1137,Education,4.0,0.085
+S1138,Humanities;Social Sciences,,0.047
+S1139,Education;Interdisciplinary and Other,1.5,0.027
+S1140,Education;Mathematics & Statistics,3.0,0.059
+S1141,Education,3.0,0.029
+S1142,Humanities;Interdisciplinary and Other,3.0,0.078
+S1143,Computer Science;Education,5.0,0.06
+S1144,Education;Interdisciplinary and Other,1.5,0.039
+S1145,Business and Management;Computer Science,,0.035
+S1146,Humanities;Interdisciplinary and Other,,0.124
+S1147,Humanities,1.5,0.016
+S1148,Business and Management;Education,,0.033
+S1149,Business and Management,,0.052
+S1150,Education;Interdisciplinary and Other,,0.031
+S1151,Education;Professions and Applied Sciences,5.0,0.066
+S1152,Business and Management;Professions and Applied Sciences,,
+S1153,Business and Management;Professions and Applied Sciences,,0.03
+S1154,Business and Management;Humanities,,0.033
+S1155,Business and Management;Interdisciplinary and Other,1.5,0.041
+S1156,Business and Management;Humanities,5.0,0.114
+S1157,Humanities,5.0,0.07
+S1158,Computer Science;Education,3.0,0.168
+S1159,Education;Professions and Applied Sciences,,0.021
+S1160,Mathematics & Statistics;Professions and Applied Sciences,1.5,0.063
+S1161,Humanities;Interdisciplinary and Other,10.0,0.061
+S1162,Business and Management;Professions and Applied Sciences,,0.088
+S1163,Professions and Applied Sciences;Social Sciences,1.5,0.075
+S1164,Humanities;Medical Pre-Medical,1.5,0.099
+S1165,Education;Professions and Applied Sciences,,0.019
+S1166,Education;Mathematics & Statistics,3.0,0.137
+S1167,Education;Professions and Applied Sciences,1.5,0.085
+S1168,Education;Interdisciplinary and Other,,0.07
+S1169,Education;Professions and Applied Sciences,1.5,0.022
+S1170,Education,,0.024
+S1171,Business and Management;Education,2.2,0.046
+S1172,Education;Interdisciplinary and Other,,0.026
+S1173,Humanities;Professions and Applied Sciences,10.0,0.022
+S1174,Interdisciplinary and Other;Professions and Applied Sciences,,0.062
+S1175,Education,,0.022
+S1176,Computer Science;Professions and Applied Sciences,1.5,0.146
+S1177,Education;Interdisciplinary and Other,,0.021
+S1178,Education,,0.041
+S1179,Education,0.5,0.021
+S1180,Medical Pre-Medical;Professions and Applied Sciences,,0.14
+S1181,Education;Humanities,2.2,0.321
+S1182,Business and Management;Humanities,2.2,0.11
+S1183,Computer Science;Professions and Applied Sciences,3.0,0.05
+S1184,Humanities;Professions and Applied Sciences,6.0,0.231
+S1185,Interdisciplinary and Other;Medical Pre-Medical,,0.066
+S1186,Education;Interdisciplinary and Other,5.0,0.14
+S1187,Humanities;Medical Pre-Medical,4.0,0.198
+S1188,Business and Management;Medical Pre-Medical,3.0,0.057
+S1189,Humanities;Interdisciplinary and Other,3.0,0.105
+S1190,Education,5.0,0.183
+S1191,Humanities,7.0,0.058
+S1192,Education;Humanities,3.0,0.133
+S1193,Education;Professions and Applied Sciences,,0.056
+S1194,Business and Management;Education,1.5,0.232
+S1195,Humanities;Interdisciplinary and Other,4.0,0.105
+S1196,Business and Management;Education,1.5,0.047
+S1197,Business and Management;Education,,0.075
+S1198,Business and Management,,0.027
+S1199,Education,,0.055
+S1200,Medical Pre-Medical;Professions and Applied Sciences,5.0,0.116
+S1201,Computer Science;Professions and Applied Sciences,1.5,0.217
+S1202,Computer Science;Professions and Applied Sciences,,0.028
+S1203,Computer Science;Humanities,,0.031
+S1204,Business and Management;Medical Pre-Medical,5.0,0.071
+S1205,Business and Management;Humanities,1.5,0.093
+S1206,Business and Management;Interdisciplinary and Other,1.5,0.263
+S1207,Business and Management;Professions and Applied Sciences,3.0,0.08
+S1208,Business and Management;Professions and Applied Sciences,,0.033
+S1209,Education;Interdisciplinary and Other,,0.018
+S1210,Business and Management;Physical Sciences,10.0,0.094
+S1211,Interdisciplinary and Other;Professions and Applied Sciences,,0.124
+S1212,Humanities;Interdisciplinary and Other,5.0,0.117
+S1213,Business and Management;Interdisciplinary and Other,7.0,0.026
+S1214,Mathematics & Statistics;Professions and Applied Sciences,3.0,0.07
+S1215,Humanities;Professions and Applied Sciences,,0.165
+S1216,Business and Management;Professions and Applied Sciences,3.0,0.153
+S1217,Mathematics & Statistics;Professions and Applied Sciences,3.0,0.02
+S1218,Business and Management;Interdisciplinary and Other,3.0,0.039
+S1219,Interdisciplinary and Other;Professions and Applied Sciences,,0.024
+S1220,Business and Management;Professions and Applied Sciences,3.2,0.072
+S1221,Business and Management;Education,1.5,0.054
+S1222,Business and Management;Professions and Applied Sciences,,0.016
+S1223,Education,,0.072
+S1224,Computer Science;Mathematics & Statistics,1.8,0.144
+S1225,Humanities;Interdisciplinary and Other,1.5,0.047
+S1226,Education;Medical Pre-Medical,1.0,0.128
+S1227,Professions and Applied Sciences,0.5,0.067
+S1228,Business and Management;Professions and Applied Sciences,,0.042
+S1229,Computer Science;Professions and Applied Sciences,5.0,0.345
+S1230,Business and Management;Professions and Applied Sciences,,0.031
+S1231,Business and Management;Professions and Applied Sciences,,0.054
+S1232,Professions and Applied Sciences,,0.021
+S1233,Business and Management;Professions and Applied Sciences,5.0,0.091
+S1234,Business and Management;Professions and Applied Sciences,,0.074
+S1235,Education;Professions and Applied Sciences,7.5,0.402
+S1236,Humanities;Medical Pre-Medical,,0.056
+S1237,Business and Management;Education,3.0,0.074
+S1238,Computer Science;Professions and Applied Sciences,5.0,0.238
+S1239,Computer Science;Professions and Applied Sciences,7.0,0.124
+S1240,Computer Science;Professions and Applied Sciences,10.0,0.173
+S1241,Business and Management;Humanities,3.0,0.189
+S1242,Professions and Applied Sciences;Social Sciences,6.0,0.102
+S1243,Business and Management;Professions and Applied Sciences,5.0,0.096
+S1244,Humanities;Professions and Applied Sciences,,0.019
+S1245,Education;Humanities,1.0,0.028
+S1246,Humanities,,0.041
+S1247,Business and Management;Education,,0.063
+S1248,Education;Professions and Applied Sciences,,0.024
+S1249,Business and Management;Computer Science,4.0,0.133
+S1250,Interdisciplinary and Other;Medical Pre-Medical,3.0,0.014
+S1251,Computer Science;Professions and Applied Sciences,10.0,0.158
+S1252,Education;Interdisciplinary and Other,3.0,0.065
+S1253,Humanities;Social Sciences,4.0,0.218
+S1254,Business and Management;Professions and Applied Sciences,7.0,0.127
+S1255,Business and Management;Professions and Applied Sciences,,0.173
+S1256,Business and Management;Humanities,,0.042
+S1257,Education;Professions and Applied Sciences,,0.104
+S1258,Computer Science;Professions and Applied Sciences,3.0,0.053
+S1259,Business and Management;Interdisciplinary and Other,,0.03
+S1260,Business and Management;Interdisciplinary and Other,3.0,0.113
+S1261,Medical Pre-Medical;Professions and Applied Sciences,1.5,0.061
+S1262,Business and Management;Interdisciplinary and Other,4.0,0.122
+S1263,Business and Management;Professions and Applied Sciences,1.5,0.033
+S1264,Interdisciplinary and Other;Professions and Applied Sciences,7.5,0.093
+S1265,Business and Management;Professions and Applied Sciences,,0.018
+S1266,Business and Management;Professions and Applied Sciences,1.5,0.062
+S1267,Education;Professions and Applied Sciences,0.5,0.061
+S1268,Education;Professions and Applied Sciences,3.0,0.071
+S1269,Interdisciplinary and Other;Medical Pre-Medical,5.0,0.107
+S1270,Computer Science;Interdisciplinary and Other,,0.027
+S1271,Education;Professions and Applied Sciences,,0.124
+S1272,Humanities;Professions and Applied Sciences,1.5,0.078
+S1273,Education;Professions and Applied Sciences,3.0,0.128
+S1274,Medical Pre-Medical;Professions and Applied Sciences,,0.032
+S1275,Education,3.0,0.092
+S1276,Business and Management;Interdisciplinary and Other,,0.044
+S1277,Business and Management;Education,,0.027
+S1278,Business and Management;Professions and Applied Sciences,,0.054
+S1279,Education;Professions and Applied Sciences,1.5,0.023
+S1280,Education,,0.04
+S1281,Business and Management;Professions and Applied Sciences,,0.027
+S1282,Education;Professions and Applied Sciences,1.5,0.04
+S1283,Education,2.2,0.163
+S1284,Humanities;Professions and Applied Sciences,3.0,0.313
+S1285,Business and Management;Interdisciplinary and Other,4.2,0.049
+S1286,Business and Management,,0.05
+S1287,Education;Interdisciplinary and Other,,0.011
+S1288,Business and Management;Professions and Applied Sciences,7.0,0.216
+S1289,Business and Management,4.2,0.1
+S1290,Computer Science;Professions and Applied Sciences,3.0,0.14
+S1291,Computer Science;Professions and Applied Sciences,5.0,0.227
+S1292,Interdisciplinary and Other;Professions and Applied Sciences,,0.031
+S1293,Interdisciplinary and Other;Professions and Applied Sciences,3.0,0.042
+S1294,Education,1.5,0.064
+S1295,Education;Professions and Applied Sciences,1.5,0.241
+S1296,Business and Management;Professions and Applied Sciences,3.0,0.013
+S1297,Business and Management;Professions and Applied Sciences,,0.149
+S1298,Business and Management;Professions and Applied Sciences,,0.035
+S1299,Education,1.5,0.062
+S1300,Education;Professions and Applied Sciences,3.0,0.074
+S1301,Professions and Applied Sciences;Social Sciences,3.0,0.122
+S1302,Business and Management;Education,3.0,0.187
+S1303,Business and Management;Education,,0.027
+S1304,Interdisciplinary and Other;Professions and Applied Sciences,3.0,0.043
+S1305,Business and Management;Humanities,,0.03
+S1306,Business and Management;Computer Science,3.0,0.237
+S1307,Business and Management,,0.03
+S1308,Humanities;Professions and Applied Sciences,5.0,0.072
+S1309,Business and Management;Interdisciplinary and Other,,0.076
+S1310,Computer Science;Professions and Applied Sciences,,0.187
+S1311,Education;Professions and Applied Sciences,3.0,0.051
+S1312,Professions and Applied Sciences,,0.017
+S1313,Education;Humanities,4.0,0.399
+S1314,Humanities;Physical Sciences,,0.163
+S1315,Education;Humanities,,0.049
+S1316,Business and Management;Professions and Applied Sciences,5.0,0.117
+S1317,Business and Management;Professions and Applied Sciences,5.0,0.157
+S1318,Humanities;Interdisciplinary and Other,3.0,0.241
+S1319,Business and Management;Professions and Applied Sciences,5.0,0.155
+S1320,Business and Management;Professions and Applied Sciences,,0.052
+S1321,Education;Interdisciplinary and Other,,0.397
+S1322,Interdisciplinary and Other;Professions and Applied Sciences,1.5,0.011
+S1323,Business and Management;Professions and Applied Sciences,1.5,0.04
+S1324,Humanities;Professions and Applied Sciences,5.0,0.13
+S1325,Mathematics & Statistics;Professions and Applied Sciences,,0.024
+S1326,Education;Interdisciplinary and Other,1.5,0.216
+S1327,Computer Science;Professions and Applied Sciences,,0.084
+S1328,Education;Humanities,1.5,0.251
+S1329,Humanities;Interdisciplinary and Other,5.0,0.107
+S1330,Computer Science;Professions and Applied Sciences,3.0,0.081
+S1331,Interdisciplinary and Other;Professions and Applied Sciences,,0.019
+S1332,Business and Management;Mathematics & Statistics,1.5,0.032
+S1333,Computer Science;Humanities,,0.091
+S1334,Humanities;Mathematics & Statistics,,0.037
+S1335,Computer Science;Professions and Applied Sciences,2.2,0.092
+S1336,Business and Management;Humanities,,0.031
+S1337,Interdisciplinary and Other;Professions and Applied Sciences,,0.056
+S1338,Humanities;Professions and Applied Sciences,3.0,0.271
+S1339,Humanities;Professions and Applied Sciences,,0.032
+S1340,Education;Medical Pre-Medical,,0.019
+S1341,Mathematics & Statistics;Professions and Applied Sciences,3.0,0.036
+S1342,Interdisciplinary and Other;Professions and Applied Sciences,7.0,0.028
+S1343,Humanities;Interdisciplinary and Other,5.0,0.029
+S1344,Business and Management;Professions and Applied Sciences,1.5,0.082
+S1345,Professions and Applied Sciences,10.0,0.041
+S1346,Business and Management;Computer Science,,0.057
+S1347,Humanities;Medical Pre-Medical,,0.26
+S1348,Professions and Applied Sciences;Social Sciences,2.2,0.078
+S1349,Education;Interdisciplinary and Other,,0.029
+S1350,Computer Science;Professions and Applied Sciences,7.0,0.158
+S1351,Business and Management;Humanities,3.0,0.15
+S1352,Humanities;Mathematics & Statistics,5.0,0.102
+S1353,Interdisciplinary and Other;Social Sciences,5.0,0.093
+S1354,Education;Interdisciplinary and Other,3.0,0.024
+S1355,Computer Science;Professions and Applied Sciences,1.5,0.073
+S1356,Business and Management;Professions and Applied Sciences,3.0,0.032
+S1357,Business and Management;Professions and Applied Sciences,5.0,0.265
+S1358,Education,,0.085
+S1359,Computer Science;Professions and Applied Sciences,2.2,0.076
+S1360,Humanities;Interdisciplinary and Other,1.5,0.134
+S1361,Humanities;Professions and Applied Sciences,,0.044
+S1362,Education;Humanities,,0.065
+S1363,Business and Management;Humanities,1.5,0.065
+S1364,Business and Management;Interdisciplinary and Other,,0.004
+S1365,Humanities;Interdisciplinary and Other,,0.023
+S1366,Business and Management;Education,3.0,0.033
+S1367,Humanities;Medical Pre-Medical,7.0,0.136
+S1368,Humanities;Professions and Applied Sciences,5.0,0.071
+S1369,Business and Management;Interdisciplinary and Other,,0.015
+S1370,Education;Interdisciplinary and Other,5.0,0.076
+S1371,Business and Management;Professions and Applied Sciences,1.5,0.01
+S1372,Humanities;Interdisciplinary and Other,,0.052
+S1373,Humanities;Interdisciplinary and Other,,0.113
+S1374,Humanities;Professions and Applied Sciences,7.0,0.068
+S1375,Humanities;Interdisciplinary and Other,,0.305
+S1376,Humanities;Interdisciplinary and Other,,0.053
+S1377,Humanities;Interdisciplinary and Other,,0.043
+S1378,Education,3.0,0.093
+S1379,Education;Mathematics & Statistics,,0.053
+S1380,Business and Management;Professions and Applied Sciences,,0.047
+S1381,Education,1.5,0.101
+S1382,Physical Sciences;Professions and Applied Sciences,3.0,0.094
+S1383,Humanities;Interdisciplinary and Other,3.0,0.065
+S1384,Business and Management;Professions and Applied Sciences,5.0,0.034
+S1385,Education;Professions and Applied Sciences,2.2,0.021
+S1386,Business and Management;Mathematics & Statistics,3.0,0.131
+S1387,Business and Management;Professions and Applied Sciences,6.0,0.175
+S1388,Humanities;Professions and Applied Sciences,,0.051
+S1389,Business and Management;Professions and Applied Sciences,,0.059
+S1390,Interdisciplinary and Other;Professions and Applied Sciences,,0.007
+S1391,Medical Pre-Medical;Professions and Applied Sciences,3.0,0.071
+S1392,Computer Science;Professions and Applied Sciences,5.0,0.339
+S1393,Professions and Applied Sciences,1.5,0.023
+S1394,Humanities;Mathematics & Statistics,5.0,0.117
+S1395,Business and Management;Professions and Applied Sciences,10.0,0.102
+S1396,Business and Management;Education,5.0,0.17
+S1397,Humanities;Interdisciplinary and Other,1.5,0.091
+S1398,Education;Professions and Applied Sciences,3.0,0.038
+S1399,Interdisciplinary and Other;Professions and Applied Sciences,,0.023
+S1400,Education;Interdisciplinary and Other,1.5,0.031
+S1401,Computer Science;Professions and Applied Sciences,5.0,0.077
+S1402,Computer Science;Education,,0.051
+S1403,Business and Management;Computer Science,10.0,0.071
+S1404,Humanities;Interdisciplinary and Other,0.5,0.028
+S1405,Business and Management;Education,1.5,0.225
+S1406,Computer Science;Professions and Applied Sciences,,0.271
+S1407,Business and Management;Computer Science,,0.066
+S1408,Humanities;Professions and Applied Sciences,1.5,0.047
+S1409,Business and Management;Professions and Applied Sciences,5.0,0.068
+S1410,Education;Professions and Applied Sciences,0.5,0.06
+S1411,Business and Management,,0.014
+S1412,Mathematics & Statistics;Professions and Applied Sciences,7.0,0.131
+S1413,Business and Management;Professions and Applied Sciences,3.0,0.377
+S1414,Business and Management;Professions and Applied Sciences,5.0,0.12
+S1415,Education,3.0,0.054
+S1416,Education;Professions and Applied Sciences,1.5,0.162
+S1417,Professions and Applied Sciences,7.5,0.102
+S1418,Interdisciplinary and Other;Professions and Applied Sciences,,0.064
+S1419,Mathematics & Statistics;Professions and Applied Sciences,3.0,0.015
+S1420,Interdisciplinary and Other;Social Sciences,,0.03
+S1421,Mathematics & Statistics;Medical Pre-Medical,,0.13
+S1422,Business and Management;Professions and Applied Sciences,5.0,0.071
+S1423,Professions and Applied Sciences,,0.014
+S1424,Humanities;Professions and Applied Sciences,,0.141
+S1425,Computer Science;Professions and Applied Sciences,,0.056
+S1426,Education;Humanities,4.0,0.064
+S1427,Computer Science;Education,,0.034
+S1428,Business and Management;Professions and Applied Sciences,3.0,0.085
+S1429,Education;Medical Pre-Medical,2.2,0.067
+S1430,Business and Management;Professions and Applied Sciences,3.0,0.052
+S1431,Education;Professions and Applied Sciences,,0.03
+S1432,Business and Management;Social Sciences,3.0,0.037
+S1433,Business and Management;Professions and Applied Sciences,2.2,0.075
+S1434,Business and Management,,0.051
+S1435,Interdisciplinary and Other;Professions and Applied Sciences,1.5,0.032
+S1436,Education;Mathematics & Statistics,0.5,0.071
+S1437,Humanities;Professions and Applied Sciences,,0.046
+S1438,Business and Management;Medical Pre-Medical,,0.015
+S1439,Education;Professions and Applied Sciences,3.0,0.092
+S1440,Education;Professions and Applied Sciences,0.5,0.108
+S1441,Business and Management;Professions and Applied Sciences,5.0,0.039
+S1442,Computer Science;Professions and Applied Sciences,7.0,0.533
+S1443,Business and Management;Interdisciplinary and Other,7.0,0.054
+S1444,Business and Management;Education,3.0,0.206
+S1445,Business and Management;Interdisciplinary and Other,,0.027
+S1446,Business and Management;Professions and Applied Sciences,1.5,0.046
+S1447,Computer Science;Professions and Applied Sciences,1.5,0.065
+S1448,Business and Management;Professions and Applied Sciences,,0.044
+S1449,Education;Interdisciplinary and Other,1.5,0.061
+S1450,Business and Management;Professions and Applied Sciences,,0.068
+S1451,Education,1.5,0.049
+S1452,Humanities;Medical Pre-Medical,2.2,0.214
+S1453,Business and Management;Professions and Applied Sciences,1.5,0.021
+S1454,Business and Management;Education,,0.084
+S1455,Business and Management,,0.015
+S1456,Education;Professions and Applied Sciences,,0.104
+S1457,Business and Management,,0.195
+S1458,Education;Professions and Applied Sciences,,0.037
+S1459,Medical Pre-Medical;Professions and Applied Sciences,1.5,0.051
+S1460,Business and Management;Interdisciplinary and Other,5.0,0.07
+S1461,Education;Professions and Applied Sciences,5.0,0.027
+S1462,Education;Professions and Applied Sciences,,0.116
+S1463,Business and Management;Humanities,1.5,0.081
+S1464,Education;Professions and Applied Sciences,5.0,0.121
+S1465,Humanities;Professions and Applied Sciences,5.0,0.089
+S1466,Education;Medical Pre-Medical,1.5,0.017
+S1467,Education;Professions and Applied Sciences,,0.043
+S1468,Business and Management;Professions and Applied Sciences,1.5,0.038
+S1469,Humanities;Mathematics & Statistics,1.5,0.048
+S1470,Business and Management;Professions and Applied Sciences,,0.286
+S1471,Education;Professions and Applied Sciences,4.0,0.173
+S1472,Education;Professions and Applied Sciences,5.0,0.033
+S1473,Professions and Applied Sciences,3.0,0.054
+S1474,Business and Management;Education,1.5,0.023
+S1475,Business and Management;Professions and Applied Sciences,4.0,0.072
+S1476,Business and Management;Professions and Applied Sciences,,0.019
+S1477,Education;Professions and Applied Sciences,,0.02
+S1478,Business and Management,,0.075
+S1479,Business and Management;Education,,0.046
+S1480,Computer Science;Professions and Applied Sciences,3.0,0.075
+S1481,Education;Mathematics & Statistics,1.5,0.04
+S1482,Interdisciplinary and Other;Medical Pre-Medical,10.0,0.433
+S1483,Education;Professions and Applied Sciences,,0.17
+S1484,Computer Science;Professions and Applied Sciences,4.0,0.077
+S1485,Business and Management;Professions and Applied Sciences,,0.052
+S1486,Education;Interdisciplinary and Other,,0.053
+S1487,Business and Management;Professions and Applied Sciences,,0.183
+S1488,Business and Management;Professions and Applied Sciences,,0.039
+S1489,Business and Management;Professions and Applied Sciences,,0.039
+S1490,Computer Science;Professions and Applied Sciences,,0.134
+S1491,Business and Management;Professions and Applied Sciences,,0.012
+S1492,Humanities;Professions and Applied Sciences,4.0,0.203
+S1493,Medical Pre-Medical;Professions and Applied Sciences,1.5,0.113
+S1494,Education;Interdisciplinary and Other,3.0,0.022
+S1495,Business and Management;Professions and Applied Sciences,5.0,0.053
+S1496,Business and Management;Professions and Applied Sciences,5.0,0.074
+S1497,Business and Management;Medical Pre-Medical,1.5,0.092
+S1498,Medical Pre-Medical;Professions and Applied Sciences,7.0,0.047
+S1499,Business and Management;Interdisciplinary and Other,1.5,0.304
+S1500,Business and Management;Professions and Applied Sciences,7.0,0.036
+S1501,Humanities;Interdisciplinary and Other,,0.042
+S1502,Mathematics & Statistics;Professions and Applied Sciences,,0.097
+S1503,Computer Science;Professions and Applied Sciences,,0.079
+S1504,Education;Interdisciplinary and Other,3.0,0.048
+S1505,Education;Humanities,,0.121
+S1506,Business and Management;Professions and Applied Sciences,3.0,0.15
+S1507,Humanities;Professions and Applied Sciences,3.0,0.137
+S1508,Business and Management;Medical Pre-Medical,1.5,0.031
+S1509,Business and Management;Professions and Applied Sciences,0.5,0.086
+S1510,Education;Professions and Applied Sciences,,0.053
+S1511,Professions and Applied Sciences;Social Sciences,5.0,0.022
+S1512,Education,,0.019
+S1513,Business and Management;Professions and Applied Sciences,,0.071
+S1514,Business and Management;Professions and Applied Sciences,1.5,0.025
+S1515,Business and Management;Professions and Applied Sciences,3.0,0.072
+S1516,Business and Management;Professions and Applied Sciences,,0.055
+S1517,Business and Management;Education,1.5,0.089
+S1518,Business and Management;Professions and Applied Sciences,,0.014
+S1519,Humanities;Medical Pre-Medical,,0.03
+S1520,Interdisciplinary and Other;Professions and Applied Sciences,2.8,0.052
+S1521,Education;Professions and Applied Sciences,5.0,0.269
+S1522,Business and Management;Professions and Applied Sciences,2.2,0.08
+S1523,Business and Management;Education,3.0,0.064
+S1524,Education;Professions and Applied Sciences,3.0,0.087
+S1525,Education;Interdisciplinary and Other,,0.04
+S1526,Business and Management;Education,,0.02
+S1527,Professions and Applied Sciences,3.0,0.049
+S1528,Humanities;Professions and Applied Sciences,,0.075
+S1529,Business and Management;Mathematics & Statistics,4.2,0.085
+S1530,Computer Science;Professions and Applied Sciences,,0.03
+S1531,Interdisciplinary and Other;Professions and Applied Sciences,,0.059
+S1532,Business and Management;Professions and Applied Sciences,7.0,0.126
+S1533,Business and Management;Education,1.5,0.033
+S1534,Interdisciplinary and Other;Professions and Applied Sciences,,0.023
+S1535,Business and Management;Education,,0.021
+S1536,Education;Interdisciplinary and Other,,0.028
+S1537,Education;Interdisciplinary and Other,1.5,0.163
+S1538,Humanities;Interdisciplinary and Other,,0.078
+S1539,Interdisciplinary and Other;Professions and Applied Sciences,,0.007
+S1540,Business and Management;Interdisciplinary and Other,1.5,0.046
+S1541,Education,,0.074
+S1542,Mathematics & Statistics;Medical Pre-Medical,5.0,0.163
+S1543,Humanities;Social Sciences,1.5,0.035
+S1544,Humanities;Professions and Applied Sciences,1.5,
+S1545,Business and Management;Professions and Applied Sciences,,0.02
+S1546,Education;Professions and Applied Sciences,1.5,0.077
+S1547,Interdisciplinary and Other;Professions and Applied Sciences,1.5,0.032
+S1548,Education;Professions and Applied Sciences,3.0,0.039
+S1549,Education;Interdisciplinary and Other,,0.036
+S1550,Humanities;Professions and Applied Sciences,3.0,0.168
+S1551,Education;Mathematics & Statistics,,0.111
+S1552,Humanities;Professions and Applied Sciences,1.5,0.175
+S1553,Business and Management;Education,,0.04
+S1554,Education;Professions and Applied Sciences,,0.026
+S1555,Education;Humanities,5.0,0.108
+S1556,Professions and Applied Sciences,1.8,0.044
+S1557,Education;Mathematics & Statistics,3.0,0.199
+S1558,Humanities;Professions and Applied Sciences,1.5,0.095
+S1559,Humanities;Medical Pre-Medical,1.5,0.088
+S1560,Business and Management;Professions and Applied Sciences,,0.027
+S1561,Interdisciplinary and Other;Professions and Applied Sciences,1.5,0.112
+S1562,Interdisciplinary and Other;Professions and Applied Sciences,1.5,0.029
+S1563,Humanities;Interdisciplinary and Other,5.0,0.243
+S1564,Humanities;Professions and Applied Sciences,,0.054
+S1565,Business and Management;Education,2.2,0.166
+S1566,Humanities;Professions and Applied Sciences,,0.062
+S1567,Business and Management;Professions and Applied Sciences,7.0,0.031
+S1568,Business and Management;Humanities,,0.024
+S1569,Education;Professions and Applied Sciences,,0.032
+S1570,Business and Management;Humanities,,0.086
+S1571,Business and Management;Humanities,,0.08
+S1572,Humanities,1.5,0.053
+S1573,Computer Science;Humanities,3.0,0.024
+S1574,Business and Management,,0.134
+S1575,Education;Mathematics & Statistics,,0.458
+S1576,Interdisciplinary and Other;Professions and Applied Sciences,10.0,0.016
+S1577,Professions and Applied Sciences;Social Sciences,7.5,0.202
+S1578,Business and Management;Social Sciences,5.0,0.173
+S1579,Humanities;Medical Pre-Medical,3.0,0.16
+S1580,Humanities;Professions and Applied Sciences,1.5,0.023
+S1581,Education;Interdisciplinary and Other,,0.092
+S1582,Computer Science;Humanities,,0.319
+S1583,Business and Management;Computer Science,,0.02
+S1584,Business and Management;Professions and Applied Sciences,4.0,0.185
+S1585,Professions and Applied Sciences,1.5,0.118
+S1586,Professions and Applied Sciences,5.0,0.132
+S1587,Humanities;Professions and Applied Sciences,,0.034
+S1588,Humanities;Interdisciplinary and Other,3.0,0.06
+S1589,Business and Management;Social Sciences,,0.137
+S1590,Business and Management;Professions and Applied Sciences,,0.068
+S1591,Education;Professions and Applied Sciences,1.5,0.034
+S1592,Professions and Applied Sciences;Social Sciences,1.5,0.153
+S1593,Computer Science;Professions and Applied Sciences,3.0,0.133
+S1594,Business and Management;Professions and Applied Sciences,3.2,0.157
+S1595,Computer Science;Professions and Applied Sciences,,0.05
+S1596,Humanities;Interdisciplinary and Other,,0.064
+S1597,Business and Management;Professions and Applied Sciences,4.0,0.039
+S1598,Humanities;Professions and Applied Sciences,3.0,0.153
+S1599,Humanities;Mathematics & Statistics,4.0,0.199
+S1600,Education;Humanities,5.0,0.139
+S1601,Business and Management;Professions and Applied Sciences,10.0,0.13
+S1602,Humanities;Mathematics & Statistics,6.5,0.044
+S1603,Interdisciplinary and Other;Professions and Applied Sciences,7.0,0.021
+S1604,Computer Science;Mathematics & Statistics,,0.531
+S1605,Business and Management;Professions and Applied Sciences,1.5,0.133
+S1606,Humanities;Professions and Applied Sciences,,0.028
+S1607,Mathematics & Statistics;Professions and Applied Sciences,1.5,0.03
+S1608,Professions and Applied Sciences,3.0,0.064
+S1609,Business and Management;Professions and Applied Sciences,3.0,0.047
+S1610,Professions and Applied Sciences,3.0,0.248
+S1611,Computer Science;Professions and Applied Sciences,3.0,0.167
+S1612,Medical Pre-Medical;Professions and Applied Sciences,,0.015
+S1613,Mathematics & Statistics;Professions and Applied Sciences,4.0,0.064
+S1614,Education;Humanities,,0.021
+S1615,Interdisciplinary and Other;Professions and Applied Sciences,,0.092
+S1616,Business and Management;Professions and Applied Sciences,1.5,0.033
+S1617,Business and Management;Professions and Applied Sciences,5.0,0.152
+S1618,Business and Management;Professions and Applied Sciences,3.0,0.029
+S1619,Education;Professions and Applied Sciences,7.0,0.07
+S1620,Business and Management;Education,,0.048
+S1621,Humanities;Professions and Applied Sciences,1.5,0.187
+S1622,Humanities;Professions and Applied Sciences,,0.023
+S1623,Professions and Applied Sciences,,0.017
+S1624,Professions and Applied Sciences;Social Sciences,1.5,0.062
+S1625,Business and Management;Professions and Applied Sciences,,0.02
+S1626,Business and Management;Professions and Applied Sciences,,0.09
+S1627,Humanities;Interdisciplinary and Other,1.5,0.032
+S1628,Professions and Applied Sciences,8.5,0.149
+S1629,Business and Management;Humanities,,0.097
+S1630,Business and Management;Professions and Applied Sciences,1.5,0.155
+S1631,Humanities;Interdisciplinary and Other,,0.057
+S1632,Business and Management;Professions and Applied Sciences,7.0,0.097
+S1633,Interdisciplinary and Other;Professions and Applied Sciences,7.0,0.085
+S1634,Professions and Applied Sciences,,0.103
+S1635,Education;Humanities,3.0,0.091
+S1636,Interdisciplinary and Other;Professions and Applied Sciences,,0.182
+S1637,Business and Management;Professions and Applied Sciences,5.0,0.029
+S1638,Education;Professions and Applied Sciences,3.0,0.017
+S1639,Professions and Applied Sciences,3.0,0.138
+S1640,Business and Management;Professions and Applied Sciences,,0.061
+S1641,Business and Management;Professions and Applied Sciences,7.0,0.055
+S1642,Interdisciplinary and Other;Professions and Applied Sciences,6.0,0.144
+S1643,Computer Science;Professions and Applied Sciences,5.0,0.207
+S1644,Professions and Applied Sciences,3.0,0.026
+S1645,Humanities;Professions and Applied Sciences,,0.056
+S1646,Business and Management;Medical Pre-Medical,2.2,0.121
+S1647,Medical Pre-Medical;Professions and Applied Sciences,1.5,0.03
+S1648,Education;Humanities,,0.064
+S1649,Business and Management;Professions and Applied Sciences,5.0,0.164
+S1650,Business and Management;Professions and Applied Sciences,1.5,0.034
+S1651,Education;Mathematics & Statistics,3.0,0.162
+S1652,Education;Professions and Applied Sciences,1.5,0.064
+S1653,Business and Management;Professions and Applied Sciences,,0.018
+S1654,Education;Mathematics & Statistics,1.5,0.109
+S1655,Education;Social Sciences,3.0,0.057
+S1656,Business and Management;Professions and Applied Sciences,,0.051
+S1657,Interdisciplinary and Other;Professions and Applied Sciences,,0.058
+S1658,Education;Humanities,1.5,0.159
+S1659,Business and Management;Professions and Applied Sciences,7.0,0.116
+S1660,Business and Management;Education,5.0,0.024
+S1661,Mathematics & Statistics;Professions and Applied Sciences,5.0,0.065
+S1662,Business and Management;Professions and Applied Sciences,3.0,0.041
+S1663,Education;Interdisciplinary and Other,,0.03
+S1664,Interdisciplinary and Other;Social Sciences,3.0,0.027
+S1665,Interdisciplinary and Other;Professions and Applied Sciences,,0.064
+S1666,Computer Science;Education,3.2,0.212
+S1667,Education;Professions and Applied Sciences,1.5,0.058
+S1668,Business and Management;Professions and Applied Sciences,,0.022
+S1669,Business and Management;Interdisciplinary and Other,5.0,0.132
+S1670,Business and Management;Interdisciplinary and Other,2.2,0.171
+S1671,Interdisciplinary and Other;Professions and Applied Sciences,3.0,0.02
+S1672,Business and Management;Computer Science,,0.04
+S1673,Business and Management;Professions and Applied Sciences,1.5,0.128
+S1674,Business and Management;Professions and Applied Sciences,,0.017
+S1675,Interdisciplinary and Other;Professions and Applied Sciences,,0.053
+S1676,Education;Interdisciplinary and Other,,0.038
+S1677,Business and Management;Professions and Applied Sciences,,0.093
+S1678,Business and Management;Education,,0.046
+S1679,Education;Interdisciplinary and Other,,0.138
+S1680,Education;Physical Sciences,,0.103
+S1681,Business and Management;Professions and Applied Sciences,,0.023
+S1682,Business and Management;Interdisciplinary and Other,3.0,0.238
+S1683,Education;Mathematics & Statistics,2.2,0.079
+S1684,Business and Management;Professions and Applied Sciences,1.5,0.281
+S1685,Business and Management;Professions and Applied Sciences,,0.02
+S1686,Education;Interdisciplinary and Other,3.0,0.06
+S1687,Humanities;Social Sciences,,0.04
+S1688,Education,1.5,0.013
+S1689,Education;Social Sciences,3.0,0.167
+S1690,Education;Mathematics & Statistics,1.8,0.077
+S1691,Education;Humanities,,0.036
+S1692,Business and Management;Professions and Applied Sciences,5.0,0.02
+S1693,Business and Management;Physical Sciences,,0.029
+S1694,Education;Professions and Applied Sciences,,0.621
+S1695,Mathematics & Statistics;Professions and Applied Sciences,1.8,0.046
+S1696,Interdisciplinary and Other;Professions and Applied Sciences,,0.01
+S1697,Medical Pre-Medical;Professions and Applied Sciences,,0.015
+S1698,Education;Professions and Applied Sciences,0.5,0.032
+S1699,Business and Management;Professions and Applied Sciences,7.0,0.098
+S1700,Education,1.5,0.196
+S1701,Humanities,2.2,0.118
+S1702,Humanities;Professions and Applied Sciences,2.2,0.126
+S1703,Computer Science;Interdisciplinary and Other,,0.042
+S1704,Education;Professions and Applied Sciences,,0.088
+S1705,Computer Science;Professions and Applied Sciences,,0.044
+S1706,Education,1.5,0.046
+S1707,Education;Humanities,5.0,0.164
+S1708,Business and Management;Professions and Applied Sciences,1.5,0.07
+S1709,Computer Science;Physical Sciences,10.0,0.102
+S1710,Education;Professions and Applied Sciences,3.0,0.069
+S1711,Business and Management;Education,1.5,0.126
+S1712,Education;Interdisciplinary and Other,,0.04
+S1713,Business and Management;Professions and Applied Sciences,,0.01
+S1714,Interdisciplinary and Other;Professions and Applied Sciences,,0.044
+S1715,Business and Management;Professions and Applied Sciences,1.5,0.053
+S1716,Humanities;Mathematics & Statistics,10.0,0.063
+S1717,Humanities;Interdisciplinary and Other,6.0,0.086
+S1718,Business and Management;Education,,0.027
+S1719,Business and Management;Education,,0.129
+S1720,Education;Humanities,1.5,0.046
+S1721,Humanities;Social Sciences,4.0,0.136
+S1722,Humanities;Professions and Applied Sciences,3.0,0.185
+S1723,Business and Management;Professions and Applied Sciences,,0.115
+S1724,Interdisciplinary and Other;Professions and Applied Sciences,,0.031
+S1725,Humanities;Professions and Applied Sciences,,0.023
+S1726,Humanities;Interdisciplinary and Other,1.0,0.043
+S1727,Humanities;Interdisciplinary and Other,3.0,0.094
+S1728,Interdisciplinary and Other;Medical Pre-Medical,1.5,0.053
+S1729,Humanities;Interdisciplinary and Other,,0.057
+S1730,Humanities;Interdisciplinary and Other,7.0,0.102
+S1731,Computer Science;Humanities,1.5,0.06
+S1732,Business and Management;Education,,0.031
+S1733,Humanities;Professions and Applied Sciences,5.0,0.107
+S1734,Computer Science;Interdisciplinary and Other,5.0,0.163
+S1735,Humanities;Professions and Applied Sciences,5.0,0.017
+S1736,Business and Management;Education,5.0,0.014
+S1737,Computer Science;Humanities,,0.176
+S1738,Education;Mathematics & Statistics,,0.021
+S1739,Medical Pre-Medical;Professions and Applied Sciences,0.5,0.043
+S1740,Education;Social Sciences,,0.031
+S1741,Computer Science;Professions and Applied Sciences,,0.015
+S1742,Interdisciplinary and Other;Professions and Applied Sciences,1.5,0.13
+S1743,Humanities;Interdisciplinary and Other,,0.105
+S1744,Education;Humanities,3.0,0.247
+S1745,Business and Management;Interdisciplinary and Other,5.0,0.036
+S1746,Humanities,1.5,0.06
+S1747,Education;Professions and Applied Sciences,,0.073
+S1748,Humanities;Professions and Applied Sciences,,0.027
+S1749,Humanities;Social Sciences,1.5,0.336
+S1750,Computer Science;Professions and Applied Sciences,,0.03
+S1751,Humanities;Professions and Applied Sciences,3.0,0.043
+S1752,Education;Professions and Applied Sciences,,0.02
+S1753,Education,,0.055
+S1754,Education;Humanities,,0.163
+S1755,Computer Science;Education,,0.03
+S1756,Humanities;Interdisciplinary and Other,,0.148
+S1757,Business and Management;Medical Pre-Medical,1.5,0.215
+S1758,Computer Science;Education,1.5,0.037
+S1759,Education;Professions and Applied Sciences,1.5,0.104
+S1760,Professions and Applied Sciences;Social Sciences,1.5,0.036
+S1761,Humanities;Medical Pre-Medical,3.0,0.2
+S1762,Education,,0.178
+S1763,Business and Management;Education,3.0,0.231
+S1764,Humanities;Interdisciplinary and Other,2.2,0.161
+S1765,Professions and Applied Sciences;Social Sciences,1.5,0.065
+S1766,Humanities;Professions and Applied Sciences,3.0,0.073
+S1767,Humanities;Social Sciences,5.0,0.076
+S1768,Humanities;Medical Pre-Medical,,0.041
+S1769,Humanities;Professions and Applied Sciences,,0.028
+S1770,Interdisciplinary and Other;Professions and Applied Sciences,,0.047
+S1771,Interdisciplinary and Other;Medical Pre-Medical,1.5,0.088
+S1772,Education;Professions and Applied Sciences,3.0,0.052
+S1773,Interdisciplinary and Other;Professions and Applied Sciences,1.0,0.03
+S1774,Business and Management;Education,2.2,0.058
+S1775,Education;Professions and Applied Sciences,,0.023
+S1776,Humanities,2.2,0.158
+S1777,Interdisciplinary and Other;Medical Pre-Medical,,0.022
+S1778,Business and Management;Professions and Applied Sciences,3.0,0.014
+S1779,Humanities;Professions and Applied Sciences,3.0,0.172
+S1780,Business and Management;Professions and Applied Sciences,3.0,0.082
+S1781,Business and Management;Professions and Applied Sciences,3.0,0.009
+S1782,Medical Pre-Medical;Professions and Applied Sciences,3.0,0.195
+S1783,Education;Mathematics & Statistics,4.0,0.037
+S1784,Business and Management;Professions and Applied Sciences,,0.072
+S1785,Medical Pre-Medical;Professions and Applied Sciences,,0.097
+S1786,Education,1.5,0.03
+S1787,Business and Management;Professions and Applied Sciences,,0.073
+S1788,Computer Science;Professions and Applied Sciences,5.0,0.111
+S1789,Computer Science;Professions and Applied Sciences,7.0,0.256
+S1790,Computer Science;Professions and Applied Sciences,2.2,0.138
+S1791,Education;Professions and Applied Sciences,5.0,0.213
+S1792,Education;Mathematics & Statistics,,0.054
+S1793,Business and Management;Professions and Applied Sciences,,0.013
+S1794,Business and Management;Professions and Applied Sciences,3.2,0.113
+S1795,Business and Management;Professions and Applied Sciences,,0.143
+S1796,Humanities;Interdisciplinary and Other,,0.027
+S1797,Computer Science;Interdisciplinary and Other,,0.021
+S1798,Education;Humanities,3.0,0.02
+S1799,Medical Pre-Medical;Professions and Applied Sciences,3.0,0.087
+S1800,Computer Science;Professions and Applied Sciences,2.2,0.185
+S1801,Computer Science;Professions and Applied Sciences,7.0,0.209
+S1802,Business and Management;Professions and Applied Sciences,3.0,0.052
+S1803,Professions and Applied Sciences,5.0,0.085
+S1804,Business and Management;Education,0.5,0.127
+S1805,Computer Science;Interdisciplinary and Other,,0.062
+S1806,Computer Science;Professions and Applied Sciences,3.0,0.472
+S1807,Education;Professions and Applied Sciences,1.5,0.056
+S1808,Education;Medical Pre-Medical,3.0,0.146
+S1809,Computer Science;Professions and Applied Sciences,3.2,0.071
+S1810,Computer Science;Professions and Applied Sciences,3.2,0.156
+S1811,Business and Management;Professions and Applied Sciences,1.0,0.092
+S1812,Education;Mathematics & Statistics,,0.044
+S1813,Education;Professions and Applied Sciences,5.0,0.143
+S1814,Business and Management;Medical Pre-Medical,5.0,0.04
+S1815,Business and Management;Humanities,,0.019
+S1816,Business and Management;Medical Pre-Medical,,
+S1817,Business and Management,0.5,0.042
+S1818,Humanities;Medical Pre-Medical,3.0,0.134
+S1819,Computer Science;Professions and Applied Sciences,3.0,0.057
+S1820,Medical Pre-Medical;Professions and Applied Sciences,3.0,0.017
+S1821,Medical Pre-Medical;Social Sciences,1.5,0.08
+S1822,Business and Management;Professions and Applied Sciences,1.5,0.051
+S1823,Interdisciplinary and Other;Professions and Applied Sciences,1.5,0.04
+S1824,Education,10.0,0.194
+S1825,Business and Management;Professions and Applied Sciences,2.2,0.234
+S1826,Education;Humanities,10.0,0.041
+S1827,Business and Management;Medical Pre-Medical,3.0,0.067
+S1828,Humanities;Professions and Applied Sciences,,0.019
+S1829,Computer Science;Professions and Applied Sciences,,0.041
+S1830,Business and Management;Professions and Applied Sciences,,0.096
+S1831,Business and Management;Interdisciplinary and Other,,0.053
+S1832,Professions and Applied Sciences,3.0,0.012
+S1833,Business and Management;Professions and Applied Sciences,,0.085
+S1834,Education;Medical Pre-Medical,5.0,0.052
+S1835,Medical Pre-Medical;Professions and Applied Sciences,1.5,0.055
+S1836,Computer Science;Interdisciplinary and Other,,0.079
+S1837,Education;Mathematics & Statistics,1.5,0.077
+S1838,Humanities;Professions and Applied Sciences,3.0,0.142
+S1839,Business and Management;Professions and Applied Sciences,,0.022
+S1840,Interdisciplinary and Other;Professions and Applied Sciences,10.0,0.034
+S1841,Business and Management;Professions and Applied Sciences,2.2,0.104
+S1842,Business and Management;Professions and Applied Sciences,,0.028
+S1843,Business and Management;Professions and Applied Sciences,2.2,0.012
+S1844,Business and Management;Professions and Applied Sciences,4.2,0.172
+S1845,Business and Management;Humanities,,0.074
+S1846,Computer Science;Education,,0.158
+S1847,Business and Management;Education,0.5,0.072
+S1848,Humanities;Interdisciplinary and Other,,0.044
+S1849,Education;Professions and Applied Sciences,1.5,0.062
+S1850,Education;Mathematics & Statistics,3.0,0.044
+S1851,Education;Interdisciplinary and Other,,0.177
+S1852,Interdisciplinary and Other;Professions and Applied Sciences,,0.095
+S1853,Business and Management;Interdisciplinary and Other,3.0,0.082
+S1854,Education;Interdisciplinary and Other,1.5,0.072
+S1855,Business and Management;Professions and Applied Sciences,,0.035
+S1856,Education;Professions and Applied Sciences,,0.081
+S1857,Business and Management;Professions and Applied Sciences,1.5,0.247
+S1858,Business and Management;Professions and Applied Sciences,7.0,0.057
+S1859,Business and Management;Professions and Applied Sciences,,0.074
+S1860,Education;Professions and Applied Sciences,3.0,0.067
+S1861,Business and Management;Interdisciplinary and Other,,0.051
+S1862,Education;Professions and Applied Sciences,,0.11
+S1863,Education;Mathematics & Statistics,3.0,0.181
+S1864,Education;Interdisciplinary and Other,5.0,0.807
+S1865,Education,1.5,0.042
+S1866,Business and Management;Professions and Applied Sciences,3.0,0.11
+S1867,Education;Professions and Applied Sciences,4.0,0.077
+S1868,Business and Management;Social Sciences,,0.021
+S1869,Business and Management;Professions and Applied Sciences,7.0,0.033
+S1870,Interdisciplinary and Other;Professions and Applied Sciences,,0.007
+S1871,Business and Management;Education,3.0,0.035
+S1872,Interdisciplinary and Other;Professions and Applied Sciences,,0.049
+S1873,Computer Science;Professions and Applied Sciences,,0.129
+S1874,Education;Professions and Applied Sciences,3.0,0.215
+S1875,Business and Management;Computer Science,5.0,0.156
+S1876,Education;Professions and Applied Sciences,,0.039
+S1877,Business and Management;Education,,0.108
+S1878,Computer Science;Professions and Applied Sciences,7.0,0.3
+S1879,Humanities;Medical Pre-Medical,1.5,0.078
+S1880,Education,5.0,0.048
+S1881,Humanities;Professions and Applied Sciences,1.5,0.135
+S1882,Education;Interdisciplinary and Other,1.5,0.045
+S1883,Business and Management;Professions and Applied Sciences,,0.135
+S1884,Computer Science;Education,1.5,0.421
+S1885,Computer Science;Professions and Applied Sciences,1.5,0.03
+S1886,Interdisciplinary and Other;Medical Pre-Medical,3.2,0.082
+S1887,Education;Professions and Applied Sciences,,0.049
+S1888,Business and Management;Professions and Applied Sciences,,0.02
+S1889,Computer Science;Mathematics & Statistics,3.0,0.034
+S1890,Interdisciplinary and Other;Professions and Applied Sciences,,0.013
+S1891,Business and Management;Professions and Applied Sciences,1.5,0.064
+S1892,Interdisciplinary and Other;Professions and Applied Sciences,,0.044
+S1893,Humanities;Professions and Applied Sciences,0.5,0.022
+S1894,Humanities;Professions and Applied Sciences,,0.041
+S1895,Interdisciplinary and Other;Professions and Applied Sciences,8.5,0.034
+S1896,Education;Professions and Applied Sciences,1.5,0.035
+S1897,Business and Management;Professions and Applied Sciences,5.0,0.085
+S1898,Computer Science;Professions and Applied Sciences,1.5,0.15
+S1899,Humanities;Professions and Applied Sciences,3.0,0.07
+S1900,Medical Pre-Medical;Professions and Applied Sciences,1.5,0.089
+S1901,Business and Management;Professions and Applied Sciences,,0.112
+S1902,Humanities;Interdisciplinary and Other,1.5,0.034
+S1903,Business and Management;Humanities,2.2,0.111
+S1904,Computer Science;Professions and Applied Sciences,1.5,0.142
+S1905,Interdisciplinary and Other;Medical Pre-Medical,,0.156
+S1906,Humanities;Professions and Applied Sciences,2.2,0.015
+S1907,Education;Professions and Applied Sciences,,0.033
+S1908,Interdisciplinary and Other;Professions and Applied Sciences,1.5,0.063
+S1909,Humanities;Interdisciplinary and Other,,0.183
+S1910,Education;Interdisciplinary and Other,,0.027
+S1911,Business and Management;Professions and Applied Sciences,,0.031
+S1912,Business and Management;Social Sciences,5.0,0.082
+S1913,Business and Management;Professions and Applied Sciences,,0.046
+S1914,Business and Management;Education,2.2,0.102
+S1915,Business and Management;Education,3.0,0.153
+S1916,Interdisciplinary and Other;Physical Sciences,,0.044
+S1917,Computer Science;Education,1.5,0.038
+S1918,Business and Management;Humanities,1.5,0.028
+S1919,Business and Management;Education,3.0,
+S1920,Education;Professions and Applied Sciences,5.0,0.024
+S1921,Education;Professions and Applied Sciences,3.0,0.025
+S1922,Education;Medical Pre-Medical,1.5,0.068
+S1923,Interdisciplinary and Other;Professions and Applied Sciences,5.0,0.034
+S1924,Humanities;Professions and Applied Sciences,7.0,0.257
+S1925,Computer Science;Education,,0.055
+S1926,Medical Pre-Medical;Professions and Applied Sciences,5.0,0.292
+S1927,Computer Science;Professions and Applied Sciences,,0.104
+S1928,Business and Management;Professions and Applied Sciences,7.0,0.04
+S1929,Humanities;Professions and Applied Sciences,,0.09
+S1930,Humanities;Social Sciences,5.0,0.139
+S1931,Education;Professions and Applied Sciences,5.0,0.042
+S1932,Education,3.0,0.133
+S1933,Humanities,5.0,0.199
+S1934,Humanities;Interdisciplinary and Other,5.0,0.074
+S1935,Humanities;Professions and Applied Sciences,2.2,0.016
+S1936,Education;Interdisciplinary and Other,1.5,0.077
+S1937,Business and Management;Professions and Applied Sciences,2.2,0.024
+S1938,Business and Management;Education,3.0,0.027
+S1939,Education;Interdisciplinary and Other,,0.017
+S1940,Education;Humanities,3.0,0.022
+S1941,Interdisciplinary and Other;Medical Pre-Medical,,0.037
+S1942,Business and Management;Professions and Applied Sciences,,0.03
+S1943,Education;Humanities,,0.105
+S1944,Business and Management;Professions and Applied Sciences,,0.037
+S1945,Business and Management;Education,1.5,0.094
+S1946,Education;Professions and Applied Sciences,,0.118
+S1947,Humanities;Interdisciplinary and Other,,0.203
+S1948,Education,3.0,0.034
+S1949,Humanities;Social Sciences,4.0,0.373
+S1950,Education;Professions and Applied Sciences,1.5,0.199
+S1951,Humanities,3.0,0.126
+S1952,Business and Management;Education,,0.05
+S1953,Education;Professions and Applied Sciences,3.0,0.034
+S1954,Education;Professions and Applied Sciences,1.5,0.031
+S1955,Education;Professions and Applied Sciences,1.5,0.087
+S1956,Education;Interdisciplinary and Other,,0.044
+S1957,Business and Management;Education,1.5,0.132
+S1958,Humanities;Professions and Applied Sciences,,0.023
+S1959,Interdisciplinary and Other;Professions and Applied Sciences,2.2,0.188
+S1960,Business and Management;Interdisciplinary and Other,,0.021
+S1961,Professions and Applied Sciences;Social Sciences,5.0,0.257
+S1962,Humanities;Interdisciplinary and Other,3.2,0.297
+S1963,Business and Management;Professions and Applied Sciences,3.0,0.051
+S1964,Business and Management;Education,3.0,0.053
+S1965,Business and Management;Interdisciplinary and Other,5.0,0.169
+S1966,Education;Humanities,1.5,0.105
+S1967,Business and Management;Interdisciplinary and Other,,0.021
+S1968,Business and Management;Medical Pre-Medical,7.0,0.183
+S1969,Education;Professions and Applied Sciences,7.0,0.129
+S1970,Business and Management;Education,3.0,0.145
+S1971,Computer Science;Professions and Applied Sciences,5.0,0.084
+S1972,Interdisciplinary and Other;Professions and Applied Sciences,,0.021
+S1973,Education;Professions and Applied Sciences,,
+S1974,Business and Management;Computer Science,,
+S1975,Business and Management;Interdisciplinary and Other,,
+S1976,Business and Management;Professions and Applied Sciences,,0.027
+S1977,Business and Management;Professions and Applied Sciences,,
+S1978,Business and Management;Professions and Applied Sciences,,0.013
+S1979,Business and Management;Professions and Applied Sciences,,
+S1980,Computer Science;Mathematics & Statistics,,
+S1981,Education;Professions and Applied Sciences,,
+S1982,Computer Science;Professions and Applied Sciences,,
+S1983,Business and Management;Interdisciplinary and Other,,
+S1984,Medical Pre-Medical;Professions and Applied Sciences,,0.039
+S1985,Business and Management;Professions and Applied Sciences,,0.018
+S1986,Business and Management;Professions and Applied Sciences,,0.029
+S1987,Business and Management;Professions and Applied Sciences,,0.031
+S1988,Education;Interdisciplinary and Other,,
+S1989,Business and Management;Professions and Applied Sciences,,0.016
+S1990,Education;Professions and Applied Sciences,,0.028
+S1991,Interdisciplinary and Other;Professions and Applied Sciences,,
+S1992,Humanities;Professions and Applied Sciences,,
+S1993,Humanities;Professions and Applied Sciences,,0.048
+S1994,Business and Management;Interdisciplinary and Other,,
+S1995,Professions and Applied Sciences,,0.129
+S1996,Business and Management;Professions and Applied Sciences,,
+S1997,Business and Management;Education,,
+S1998,Business and Management,,0.052
+S1999,Business and Management;Professions and Applied Sciences,,
+S2000,Business and Management;Professions and Applied Sciences,,0.003
+S2001,Medical Pre-Medical;Professions and Applied Sciences,,
+S2002,Medical Pre-Medical;Professions and Applied Sciences,,
+S2003,Business and Management;Professions and Applied Sciences,,0.043
+S2004,Interdisciplinary and Other;Professions and Applied Sciences,,
+S2005,Business and Management;Physical Sciences,,0.02
+S2006,Education;Interdisciplinary and Other,,0.008
+S2007,Physical Sciences;Professions and Applied Sciences,,0.003
+S2008,Interdisciplinary and Other;Professions and Applied Sciences,,0.018
+S2009,Medical Pre-Medical;Professions and Applied Sciences,,0.028
+S2010,Interdisciplinary and Other;Professions and Applied Sciences,,0.003
+S2011,Business and Management;Professions and Applied Sciences,,0.019
+S2012,Interdisciplinary and Other;Professions and Applied Sciences,,
+S2013,Education;Interdisciplinary and Other,,
+S2014,Business and Management;Professions and Applied Sciences,,0.146
+S2015,Professions and Applied Sciences;Social Sciences,,0.09
+S2016,Business and Management;Professions and Applied Sciences,,0.016
+S2017,Business and Management;Education,,
+S2018,Education;Interdisciplinary and Other,,
+S2019,Business and Management;Professions and Applied Sciences,,0.019
+S2020,Business and Management;Professions and Applied Sciences,,
+S2021,Professions and Applied Sciences;Social Sciences,,
+S2022,Business and Management;Social Sciences,,
+S2023,Humanities;Professions and Applied Sciences,,0.028
+S2024,Business and Management;Professions and Applied Sciences,,0.012
+S2025,Business and Management;Computer Science,,
+S2026,Computer Science;Interdisciplinary and Other,,
+S2027,Business and Management,,
+S2028,Humanities;Professions and Applied Sciences,,
+S2029,Business and Management;Professions and Applied Sciences,,
+S2030,Business and Management;Interdisciplinary and Other,,
+S2031,Business and Management;Professions and Applied Sciences,,
+S2032,Business and Management;Computer Science,,0.027
+S2033,Business and Management;Interdisciplinary and Other,,0.024
+S2034,Business and Management;Professions and Applied Sciences,,
+S2035,Business and Management;Professions and Applied Sciences,,
+S2036,Humanities;Interdisciplinary and Other,,
+S2037,Education;Professions and Applied Sciences,,
+S2038,Business and Management;Medical Pre-Medical,,0.029
+S2039,Business and Management;Education,,
+S2040,Business and Management;Education,,0.024
+S2041,Business and Management;Professions and Applied Sciences,,0.01
+S2042,Business and Management;Physical Sciences,,0.017
+S2043,Business and Management;Professions and Applied Sciences,,0.121
+S2044,Business and Management;Professions and Applied Sciences,,0.021
+S2045,Business and Management;Professions and Applied Sciences,,0.014
+S2046,Mathematics & Statistics;Professions and Applied Sciences,7.0,0.024
+S2047,Business and Management;Education,,0.018
+S2048,Business and Management;Education,7.0,0.05
+S2049,Medical Pre-Medical;Professions and Applied Sciences,,0.081
+S2050,Business and Management,,0.031
+S2051,Business and Management;Interdisciplinary and Other,,0.056
+S2052,Education;Interdisciplinary and Other,,0.103
+S2053,Business and Management;Interdisciplinary and Other,3.0,0.082
+S2054,Computer Science;Humanities,,0.057
+S2055,Business and Management;Education,,0.015
+S2056,Education;Professions and Applied Sciences,3.0,0.102
+S2057,Education;Physical Sciences,,0.033
+S2058,Computer Science;Professions and Applied Sciences,5.0,0.035
+S2059,Education;Humanities,5.0,0.087
+S2060,Humanities;Professions and Applied Sciences,,0.019
+S2061,Business and Management;Professions and Applied Sciences,,0.018
+S2062,Medical Pre-Medical;Professions and Applied Sciences,1.5,0.032
+S2063,Education;Humanities,5.0,0.041
+S2064,Business and Management;Mathematics & Statistics,3.0,0.056
+S2065,Business and Management;Professions and Applied Sciences,,0.039
+S2066,Business and Management;Computer Science,2.2,0.058
+S2067,Medical Pre-Medical;Professions and Applied Sciences,5.0,0.104
+S2068,Education;Humanities,7.0,0.05
+S2069,Education,2.2,0.159
+S2070,Education;Professions and Applied Sciences,1.5,0.072
+S2071,Humanities;Professions and Applied Sciences,3.0,0.032
+S2072,Business and Management;Education,1.5,0.146
+S2073,Business and Management;Interdisciplinary and Other,,0.029
+S2074,Business and Management;Education,,0.023
+S2075,Education;Professions and Applied Sciences,,0.024
+S2076,Business and Management;Interdisciplinary and Other,,0.014
+S2077,Business and Management;Interdisciplinary and Other,,0.047
+S2078,Medical Pre-Medical;Professions and Applied Sciences,1.0,0.117
+S2079,Education;Interdisciplinary and Other,1.5,0.092
+S2080,Business and Management;Professions and Applied Sciences,4.0,0.1
+S2081,Interdisciplinary and Other;Professions and Applied Sciences,1.5,0.068
+S2082,Education;Medical Pre-Medical,0.5,0.058
+S2083,Computer Science;Professions and Applied Sciences,3.0,0.048
+S2084,Education;Mathematics & Statistics,5.0,0.089
+S2085,Business and Management;Interdisciplinary and Other,,0.076
+S2086,Mathematics & Statistics;Professions and Applied Sciences,3.0,0.042
+S2087,Education;Interdisciplinary and Other,,0.036
+S2088,Education;Interdisciplinary and Other,,0.342
+S2089,Business and Management;Professions and Applied Sciences,1.5,0.043
+S2090,Professions and Applied Sciences;Social Sciences,,
+S2091,Humanities;Interdisciplinary and Other,1.5,0.039
+S2092,Interdisciplinary and Other;Professions and Applied Sciences,,0.023
+S2093,Education;Mathematics & Statistics,1.5,0.095
+S2094,Business and Management;Social Sciences,,0.01
+S2095,Business and Management;Interdisciplinary and Other,,0.022
+S2096,Business and Management;Professions and Applied Sciences,,0.037
+S2097,Interdisciplinary and Other;Professions and Applied Sciences,,0.052
+S2098,Education;Social Sciences,,0.046
+S2099,Business and Management;Professions and Applied Sciences,,0.013
+S2100,Business and Management;Humanities,,0.021
+S2101,Mathematics & Statistics;Social Sciences,3.0,0.046
+S2102,Business and Management;Professions and Applied Sciences,,0.013
+S2103,Business and Management;Education,,0.035
+S2104,Interdisciplinary and Other;Medical Pre-Medical,1.5,0.059
+S2105,Business and Management;Professions and Applied Sciences,,0.034
+S2106,Business and Management;Mathematics & Statistics,1.5,0.088
+S2107,Computer Science;Interdisciplinary and Other,1.5,0.145
+S2108,Medical Pre-Medical;Social Sciences,,0.014
+S2109,Humanities;Interdisciplinary and Other,,0.021
+S2110,Education,,0.029
+S2111,Education,7.0,0.157
+S2112,Education;Humanities,5.0,0.05
+S2113,Education;Interdisciplinary and Other,,0.071
+S2114,Computer Science;Education,,0.02
+S2115,Humanities,,0.067
+S2116,Humanities;Professions and Applied Sciences,,0.027
+S2117,Education;Professions and Applied Sciences,,0.033
+S2118,Business and Management;Humanities,5.0,0.163
+S2119,Business and Management;Education,0.5,0.076
+S2120,Business and Management;Education,,0.018
+S2121,Business and Management;Professions and Applied Sciences,,0.033
+S2122,Humanities;Interdisciplinary and Other,,0.048
+S2123,Business and Management;Education,,0.035
+S2124,Education,,0.08
+S2125,Education;Humanities,,0.031
+S2126,Business and Management;Professions and Applied Sciences,,0.062
+S2127,Education;Professions and Applied Sciences,,0.025
+S2128,Business and Management;Humanities,,0.304
+S2129,Mathematics & Statistics;Professions and Applied Sciences,4.0,0.114
+S2130,Business and Management;Professions and Applied Sciences,,0.042
+S2131,Business and Management;Professions and Applied Sciences,,
+S2132,Education;Interdisciplinary and Other,,0.036
+S2133,Interdisciplinary and Other;Physical Sciences,,0.033
+S2134,Business and Management;Professions and Applied Sciences,4.0,0.151
+S2135,Business and Management,,0.03
+S2136,Education;Humanities,3.0,0.026
+S2137,Education;Humanities,1.5,0.021
+S2138,Business and Management;Education,,0.214
+S2139,Computer Science;Education,,0.103
+S2140,Business and Management;Humanities,,
+S2141,Business and Management;Education,,0.035
+S2142,Education;Humanities,,0.023
+S2143,Education;Humanities,3.2,0.182
+S2144,Business and Management;Professions and Applied Sciences,,0.063
+S2145,Humanities,,0.042
+S2146,Education,,0.175
+S2147,Professions and Applied Sciences;Social Sciences,3.0,0.29
+S2148,Business and Management;Professions and Applied Sciences,3.0,0.085
+S2149,Humanities;Medical Pre-Medical,2.2,0.152
+S2150,Business and Management,5.0,0.102
+S2151,Business and Management;Interdisciplinary and Other,,
+S2152,Business and Management;Professions and Applied Sciences,,0.048
+S2153,Education;Professions and Applied Sciences,,0.061
+S2154,Computer Science;Professions and Applied Sciences,7.0,0.051
+S2155,Interdisciplinary and Other;Professions and Applied Sciences,,0.06
+S2156,Business and Management;Social Sciences,5.0,0.073
+S2157,Humanities;Interdisciplinary and Other,,0.037
+S2158,Education;Medical Pre-Medical,,0.059
+S2159,Medical Pre-Medical;Professions and Applied Sciences,,0.015
+S2160,Humanities;Professions and Applied Sciences,,0.037
+S2161,Interdisciplinary and Other,,0.028
+S2162,Education;Mathematics & Statistics,5.0,0.103
+S2163,Education;Professions and Applied Sciences,,0.018
+S2164,Education;Interdisciplinary and Other,,0.073
+S2165,Business and Management;Professions and Applied Sciences,1.5,0.214
+S2166,Business and Management;Professions and Applied Sciences,1.5,0.067
+S2167,Business and Management;Education,1.5,0.038
+S2168,Business and Management;Education,,0.048
+S2169,Education;Professions and Applied Sciences,,0.072
+S2170,Business and Management;Professions and Applied Sciences,7.0,0.024
+S2171,Business and Management;Education,1.0,0.065
+S2172,Education;Mathematics & Statistics,5.0,0.211
+S2173,Business and Management;Interdisciplinary and Other,1.5,0.137
+S2174,Computer Science;Education,3.0,0.07
+S2175,Business and Management;Computer Science,3.0,0.02
+S2176,Education;Professions and Applied Sciences,,
+S2177,Education,,0.043
+S2178,Education;Professions and Applied Sciences,,0.032
+S2179,Computer Science;Humanities,,0.056
+S2180,Business and Management;Education,,0.018
+S2181,Business and Management;Professions and Applied Sciences,,0.017
+S2182,Business and Management;Humanities,1.5,
+S2183,Computer Science;Interdisciplinary and Other,,0.014
+S2184,Computer Science;Education,5.0,0.057
+S2185,Humanities;Medical Pre-Medical,,0.014
+S2186,Humanities;Professions and Applied Sciences,1.5,0.176
+S2187,Business and Management;Interdisciplinary and Other,,0.074
+S2188,Business and Management;Interdisciplinary and Other,,0.065
+S2189,Education;Medical Pre-Medical,3.0,0.06
+S2190,Computer Science;Professions and Applied Sciences,,
+S2191,Education;Professions and Applied Sciences,,0.031
+S2192,Business and Management;Interdisciplinary and Other,,0.025
+S2193,Humanities;Professions and Applied Sciences,,0.142
+S2194,Business and Management;Professions and Applied Sciences,1.5,0.008
+S2195,Education;Professions and Applied Sciences,,0.015
+S2196,Computer Science;Interdisciplinary and Other,,0.012
+S2197,Professions and Applied Sciences;Social Sciences,,
+S2198,Humanities;Mathematics & Statistics,,0.05
+S2199,Education,,0.032
+S2200,Interdisciplinary and Other;Professions and Applied Sciences,3.0,0.052
+S2201,Education;Mathematics & Statistics,1.8,0.097
+S2202,Education;Professions and Applied Sciences,3.0,0.106
+S2203,Business and Management;Professions and Applied Sciences,7.5,0.026
+S2204,Education,,0.122
+S2205,Education;Humanities,2.2,0.022
+S2206,Humanities;Professions and Applied Sciences,,0.2
+S2207,Computer Science;Professions and Applied Sciences,,0.074
+S2208,Education,,0.036
+S2209,Education,3.0,0.065
+S2210,Business and Management;Education,1.5,0.083
+S2211,Interdisciplinary and Other;Professions and Applied Sciences,,0.115
+S2212,Education;Humanities,,0.024
+S2213,Business and Management;Professions and Applied Sciences,,0.02
+S2214,Interdisciplinary and Other;Social Sciences,7.0,0.054
+S2215,Computer Science;Education,1.5,0.065
+S2216,Education;Interdisciplinary and Other,1.5,0.029
+S2217,Computer Science;Professions and Applied Sciences,3.0,0.017
+S2218,Humanities;Professions and Applied Sciences,3.0,0.128
+S2219,Education;Physical Sciences,,0.118
+S2220,Education;Humanities,,0.134
+S2221,Education;Mathematics & Statistics,,0.135
+S2222,Business and Management;Humanities,,0.021
+S2223,Computer Science;Interdisciplinary and Other,1.5,0.041
+S2224,Computer Science;Professions and Applied Sciences,,0.065
+S2225,Business and Management;Professions and Applied Sciences,1.5,0.028
+S2226,Education;Humanities,4.0,0.024
+S2227,Business and Management;Social Sciences,,0.042
+S2228,Medical Pre-Medical;Professions and Applied Sciences,1.5,0.049
+S2229,Business and Management;Professions and Applied Sciences,,0.056
+S2230,Education;Professions and Applied Sciences,1.5,0.029
+S2231,Business and Management;Professions and Applied Sciences,,0.036
+S2232,Medical Pre-Medical;Professions and Applied Sciences,,0.03
+S2233,Education;Interdisciplinary and Other,1.5,0.032
+S2234,Education;Mathematics & Statistics,0.5,0.058
+S2235,Education;Social Sciences,3.0,0.045
+S2236,Medical Pre-Medical;Professions and Applied Sciences,5.0,0.072
+S2237,Business and Management;Education,,0.15
+S2238,Business and Management;Professions and Applied Sciences,,0.022
+S2239,Humanities;Social Sciences,5.0,0.276
+S2240,Education;Humanities,4.0,0.052
+S2241,Humanities;Social Sciences,,0.015
+S2242,Mathematics & Statistics;Physical Sciences,,0.173
+S2243,Humanities;Social Sciences,1.5,0.058
+S2244,Humanities;Medical Pre-Medical,1.5,0.227
+S2245,Business and Management;Education,,0.042
+S2246,Medical Pre-Medical;Professions and Applied Sciences,,0.026
+S2247,Humanities;Interdisciplinary and Other,,0.018
+S2248,Business and Management;Medical Pre-Medical,,0.025
+S2249,Education,,0.041
+S2250,Education;Interdisciplinary and Other,3.2,0.058
+S2251,Professions and Applied Sciences;Social Sciences,5.0,0.064
+S2252,Education;Professions and Applied Sciences,,0.068
+S2253,Education,,0.074
+S2254,Medical Pre-Medical;Professions and Applied Sciences,3.0,0.024
+S2255,Humanities;Interdisciplinary and Other,3.0,0.051
+S2256,Education;Professions and Applied Sciences,,0.049
+S2257,Medical Pre-Medical;Professions and Applied Sciences,,0.013
+S2258,Humanities;Interdisciplinary and Other,,0.048
+S2259,Business and Management;Professions and Applied Sciences,,0.015
+S2260,Education;Professions and Applied Sciences,,0.034
+S2261,Computer Science;Professions and Applied Sciences,,0.088
+S2262,Education;Mathematics & Statistics,2.2,0.067
+S2263,Interdisciplinary and Other;Professions and Applied Sciences,1.5,0.047
+S2264,Education;Mathematics & Statistics,,0.021
+S2265,Education,1.5,0.102
+S2266,Education;Professions and Applied Sciences,2.2,0.022
+S2267,Education;Interdisciplinary and Other,,0.039
+S2268,Business and Management;Education,3.0,0.025
+S2269,Education;Humanities,,0.045
+S2270,Business and Management;Education,3.0,0.039
+S2271,Business and Management;Professions and Applied Sciences,3.0,0.158
+S2272,Education;Interdisciplinary and Other,,0.082
+S2273,Humanities,,0.051
+S2274,Professions and Applied Sciences;Social Sciences,3.0,0.039
+S2275,Computer Science;Professions and Applied Sciences,3.0,0.051
+S2276,Education;Humanities,,0.045
+S2277,Business and Management;Professions and Applied Sciences,,0.022
+S2278,Business and Management;Interdisciplinary and Other,,0.027
+S2279,Humanities;Professions and Applied Sciences,1.5,0.133
+S2280,Humanities;Medical Pre-Medical,1.5,0.032
+S2281,Education;Humanities,,0.026
+S2282,Business and Management;Professions and Applied Sciences,,0.176
+S2283,Education;Professions and Applied Sciences,2.2,0.508
+S2284,Business and Management;Computer Science,1.5,0.043
+S2285,Interdisciplinary and Other;Professions and Applied Sciences,,0.01
+S2286,Business and Management;Professions and Applied Sciences,,0.04
+S2287,Business and Management;Mathematics & Statistics,,0.043
+S2288,Business and Management;Interdisciplinary and Other,,0.175
+S2289,Business and Management;Education,3.0,0.022
+S2290,Business and Management;Education,1.5,0.042
+S2291,Education;Humanities,,0.078
+S2292,Education;Humanities,3.0,0.073
+S2293,Education;Mathematics & Statistics,,0.032
+S2294,Business and Management;Professions and Applied Sciences,,0.033
+S2295,Humanities;Professions and Applied Sciences,,0.036
+S2296,Education;Medical Pre-Medical,1.5,0.022
+S2297,Education;Interdisciplinary and Other,0.5,0.143
+S2298,Education;Mathematics & Statistics,1.5,0.096
+S2299,Education;Professions and Applied Sciences,,0.027
+S2300,Education;Humanities,,0.17
+S2301,Education,,0.078
+S2302,Business and Management;Social Sciences,,0.015
+S2303,Education,,0.025
+S2304,Interdisciplinary and Other;Professions and Applied Sciences,,0.014
+S2305,Education;Professions and Applied Sciences,,0.027
+S2306,Education;Humanities,3.0,0.073
+S2307,Education;Professions and Applied Sciences,5.0,0.134
+S2308,Business and Management;Professions and Applied Sciences,,0.044
+S2309,Business and Management;Interdisciplinary and Other,,0.102
+S2310,Computer Science;Interdisciplinary and Other,,0.078
+S2311,Education,1.5,0.169
+S2312,Education,1.5,0.083
+S2313,Business and Management;Professions and Applied Sciences,0.5,0.029

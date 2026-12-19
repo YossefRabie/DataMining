@@ -1,0 +1,12 @@
+step,issue,count,action
+1-raw,raw person-course rows,325199,starting point
+1-raw,columns entirely missing / withheld artifacts (roles-like tokens),0,documented in profile; unused columns dropped by selection below
+2-dedupe,duplicate user+course rows,147,dropped (kept record with highest nevents)
+3-catalog,courses with >= 500 registrations,187 of 238,kept as recommendable catalog; long-tail courses dropped (no learnable signal)
+4-cohort,viewed enrollments in kept courses,75724,registered-but-never-viewed rows excluded from enrollment history
+4-cohort,users with >=3 viewed courses spanning >=2 quarters,2313,kept (of 224914 raw users); single-course users cannot support next-course prediction
+5-grades,viewed enrollments with a recorded grade (grade_known=1),3994 of 10112,grade present only where course has sufficient scored activities; ungraded viewed courses keep completion sentinel 100 with grade_known=0
+5-grades,grade values above 1.0 in source (clipped),0,clipped to 100 after scaling
+6-catalog,catalog courses appearing in cohort enrollments,185,written to data/courses.csv (names are discipline + de-identified id; source provides no titles)
+7-students,users with survey expected-hours answered,1064,"study_hours = survey midpoint where answered, else blank (model imputes train median); attendance = mean(days-active / course length, capped at 1) over viewed courses"
+8-output,final students / courses / enrollments,2313 / 185 / 10112,written to data/*.csv; grade_known flags recorded-grade rows for the grade model
