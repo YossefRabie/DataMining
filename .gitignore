@@ -3,3 +3,6 @@ __pycache__/
 .ipynb_checkpoints/
 # duplicate download archive of data/raw/canvas/ (extracted copy is committed)
 data/raw/canvas/dataverse_files_canvas.zip
+# Streamlit runtime state (created by app Save/bookmark actions)
+data/saved_profiles.json
+data/feedback.csv
